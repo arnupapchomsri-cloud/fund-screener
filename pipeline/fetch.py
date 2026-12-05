@@ -45,9 +45,14 @@ def week_windows(start, end):
         d += dt.timedelta(days=7)
 
 
+PAGING = {}    # week or day -> how the download went
+
+
 def nav_window(win):
     a, b = win
-    rows = get_all("/daily-info/nav", {"start_nav_date": a.isoformat(), "end_nav_date": b.isoformat()})
+    info = PAGING[win] = {}
+    rows = get_all("/daily-info/nav", {"start_nav_date": a.isoformat(), "end_nav_date": b.isoformat()}, info)
+    info["raw"] = len(rows)
     out = {}
     for r in rows:
         date, nav = (r.get("nav_date") or "")[:10], store.num(r.get("last_val"))
@@ -83,9 +88,24 @@ def navs(windows, deadline, mark_done):
             store.save("state", state)
         log(f"  {batch[-1][0]} .. {batch[0][1]}: {sum(len(r) for _, r in results)} rows")
         if not mark_done:
-            for a, rows in results:
-                log(f"    week of {a}: {len(rows)} rows, latest NAV date {max((k[2] for k in rows), default='-')}")
+            for (a, rows), win in zip(results, batch):
+                i_ = PAGING[win]
+                log(f"    week of {a}: {len(rows)} rows (raw {i_['raw']}, pages {i_.get('pages')}, end {i_.get('end')}), "
+                    f"latest NAV date {max((k[2] for k in rows), default='-')}")
     return True
+
+
+def check_nav():
+    """Ask for single days and compare with what is stored, to catch incomplete downloads."""
+    log("NAV completeness check")
+    monday = TODAY - dt.timedelta(days=TODAY.weekday())
+    for weeks in (1, 2, 3):
+        day = monday - dt.timedelta(weeks=weeks) + dt.timedelta(days=2)    # a Wednesday
+        _, fresh = nav_window((day, day))
+        stored = {k for k in store.load_nav_year(day.year) if k[2] == day.isoformat()}
+        i = PAGING[(day, day)]
+        log(f"  {day}: single-day query {len(fresh)} rows (raw {i['raw']}, pages {i.get('pages')}, end {i.get('end')}); "
+            f"stored {len(stored)}; new in this query {len(set(fresh) - stored)}; missing from it {len(stored - set(fresh))}")
 
 
 # ---------------------------------------------------------------- factsheet and portfolio
@@ -202,6 +222,7 @@ def main():
     log("Recent NAV")
     recent = list(week_windows(TODAY - dt.timedelta(days=a.days), TODAY))[::-1]
     step("recent NAV", lambda: navs(recent, deadline, False))
+    step("NAV check", check_nav)
     for name, fn, every in (("dividends", dividends, 1), ("factsheet", factsheets, 7), ("portfolio", portfolio, 7)):
         if a.refresh or stale(name, every):
             if step(name, fn):

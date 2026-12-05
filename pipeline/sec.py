@@ -56,8 +56,8 @@ def get(path, params):
     raise ApiError(f"gave up: {path}")
 
 
-def get_all(path, params=None):
-    """Follow next_cursor until the last page."""
+def get_all(path, params=None, info=None):
+    """Follow next_cursor until the last page. `info`, if given, records how paging went."""
     rows, cursor, seen = [], None, set()
     while True:
         p = dict(params or {}, page_size=100)
@@ -65,8 +65,18 @@ def get_all(path, params=None):
             p["next_cursor"] = cursor
         d = get(path, p)
         items = d.get("items") or []
+        for _ in range(3):                 # an empty page in the middle of a listing is suspicious
+            if items or not p.get("next_cursor"):
+                break
+            time.sleep(5)
+            d = get(path, p)
+            items = d.get("items") or []
         rows += items
         cursor = d.get("next_cursor")
+        if info is not None:
+            info["pages"] = info.get("pages", 0) + 1
+            info["end"] = ("EMPTY PAGE" if not items and p.get("next_cursor") else "REPEATED CURSOR" if cursor in seen
+                           else "no items" if not items else "ok" if not cursor else "")
         if not cursor or not items or cursor in seen:
             return rows
         seen.add(cursor)
