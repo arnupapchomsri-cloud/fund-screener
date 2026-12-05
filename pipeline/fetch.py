@@ -45,94 +45,100 @@ def week_windows(start, end):
         d += dt.timedelta(days=7)
 
 
-PAGING = {}    # week or day -> how the download went
-
-
-def nav_window(win):
-    a, b = win
-    info = PAGING[win] = {}
-    rows = get_all("/daily-info/nav", {"start_nav_date": a.isoformat(), "end_nav_date": b.isoformat()}, info)
-    info["raw"] = len(rows)
+def parse_nav(rows):
     out = {}
     for r in rows:
         date, nav = (r.get("nav_date") or "")[:10], store.num(r.get("last_val"))
         if r.get("proj_id") and date and nav and nav > 0:
             aum = store.num(r.get("net_asset"))
             out[(r["proj_id"], cls_name(r.get("fund_class_name")), date)] = (repr(nav), "" if aum is None else repr(aum))
-    return a, out
+    return out
 
 
-def navs(windows, deadline, mark_done):
-    """Fetch in batches, newest first, writing to disk after each batch."""
-    state = store.load("state", {})
-    done = set(state.get("weeks", []))
-    for i in range(0, len(windows), 8):
+def save_navs(found):
+    by_year = {}
+    for k, v in found.items():
+        by_year.setdefault(int(k[2][:4]), {})[k] = v
+    for year, rows in by_year.items():
+        current = store.load_nav_year(year)
+        current.update(rows)
+        store.save_nav_year(year, current)
+
+
+def nav_window(win):
+    a, b = win
+    return a, parse_nav(get_all("/daily-info/nav", {"start_nav_date": a.isoformat(), "end_nav_date": b.isoformat()}))
+
+
+def navs_by_date(windows):
+    """Quick sweep: everything the API lists for each week. It can leave funds out, hence navs_by_fund."""
+    with ThreadPoolExecutor(8) as pool:
+        results = list(pool.map(nav_window, windows))
+    found = {}
+    for a, rows in results:
+        found.update(rows)
+        log(f"  week of {a}: {len(rows)} rows, latest {max((k[2] for k in rows), default='-')}")
+    save_navs(found)
+
+
+def nav_fund(pid, start):
+    """One fund's NAVs since `start`; None if the request failed."""
+    def ask(a, b):
+        return get_all("/daily-info/nav", {"proj_id": pid, "start_nav_date": a.isoformat(), "end_nav_date": b.isoformat()})
+    try:
+        try:
+            return parse_nav(ask(start, TODAY))
+        except ApiError as e:
+            if not str(e).startswith("400") or (TODAY - start).days <= 366:
+                raise
+            rows, a = [], start              # long ranges refused: go year by year
+            while a <= TODAY:
+                b = min(a + dt.timedelta(days=365), TODAY)
+                rows += ask(a, b)
+                a = b + dt.timedelta(days=1)
+            return parse_nav(rows)
+    except ApiError as e:
+        log(f"  {pid}: {e}")
+        return None
+
+
+def navs_by_fund(ids, start, deadline, years=0):
+    """Ask fund by fund, saving every 250 funds. With `years`, remember which funds are finished."""
+    got = empty = bad = total = 0
+    first, last = "9999", ""
+    for i in range(0, len(ids), 250):
         if time.time() > deadline:
-            log(f"  time budget used up; {len(windows) - i} weeks left. Run the backfill again to continue.")
-            return False
-        batch = windows[i:i + 8]
+            log(f"  time budget used up; {len(ids) - i} funds left. Run the backfill again to continue.")
+            break
+        batch = ids[i:i + 250]
         with ThreadPoolExecutor(8) as pool:
-            results = list(pool.map(nav_window, batch))
-        by_year = {}
-        for _, rows in results:
-            for k, v in rows.items():
-                by_year.setdefault(int(k[2][:4]), {})[k] = v
-        for year, rows in by_year.items():
-            current = store.load_nav_year(year)
-            current.update(rows)
-            store.save_nav_year(year, current)
-        if mark_done:
-            # only weeks old enough that late submissions have arrived
-            done |= {a.isoformat() for a, _ in batch if (TODAY - a).days > 30}
-            state["weeks"] = sorted(done)
+            results = list(pool.map(lambda p: nav_fund(p, start), batch))
+        found, finished = {}, []
+        for pid, rows in zip(batch, results):
+            if rows is None:
+                bad += 1
+            elif not rows:
+                empty += 1                   # not marked as finished, so it is asked again next time
+            else:
+                got += 1
+                finished.append(pid)
+                found.update(rows)
+        save_navs(found)
+        total += len(found)
+        if found:
+            first, last = min(first, min(k[2] for k in found)), max(last, max(k[2] for k in found))
+        if years:
+            state = store.load("state", {})
+            done = state.get("funds_done", {})
+            done.update({p: years for p in finished})
+            state["funds_done"] = done
             store.save("state", state)
-        log(f"  {batch[-1][0]} .. {batch[0][1]}: {sum(len(r) for _, r in results)} rows")
-        if not mark_done:
-            for (a, rows), win in zip(results, batch):
-                i_ = PAGING[win]
-                log(f"    week of {a}: {len(rows)} rows (raw {i_['raw']}, pages {i_.get('pages')}, end {i_.get('end')}), "
-                    f"latest NAV date {max((k[2] for k in rows), default='-')}")
-    return True
+        log(f"  {i + len(batch)}/{len(ids)} funds: {got} with data, {empty} empty, {bad} failed; "
+            f"{total} rows, {first if total else '-'} .. {last or '-'}")
 
 
-def check_nav():
-    """Ask for single days and compare with what is stored, to catch incomplete downloads."""
-    log("NAV completeness check")
-    monday = TODAY - dt.timedelta(days=TODAY.weekday())
-    for weeks in (1, 2, 3):
-        day = monday - dt.timedelta(weeks=weeks) + dt.timedelta(days=2)    # a Wednesday
-        _, fresh = nav_window((day, day))
-        stored = {k for k in store.load_nav_year(day.year) if k[2] == day.isoformat()}
-        i = PAGING[(day, day)]
-        log(f"  {day}: single-day query {len(fresh)} rows (raw {i['raw']}, pages {i.get('pages')}, end {i.get('end')}); "
-            f"stored {len(stored)}; new in this query {len(set(fresh) - stored)}; missing from it {len(stored - set(fresh))}")
-
-
-def probe_funds():
-    """Ask fund by fund for rows that the by-date query leaves out."""
-    log("NAV per-fund probe")
-    monday = TODAY - dt.timedelta(days=TODAY.weekday())
-    day = monday - dt.timedelta(weeks=1) + dt.timedelta(days=2)
-    _, fresh = nav_window((day, day))
-    stored = {k for k in store.load_nav_year(day.year) if k[2] == day.isoformat()}
-    gone = sorted(stored - set(fresh))
-    shown = {k[0] for k in fresh}
-    log(f"  {day}: {len(gone)} rows missing, from {len({k[0] for k in gone})} funds; "
-        f"{len({k[0] for k in gone} - shown)} of those funds are absent altogether")
-    listed = sorted({r["proj_id"] for r in store.load("profiles", {}).get("rows", []) if r.get("proj_id")})
-    never = [p for p in listed if p not in {k[0] for k in stored}]
-    log(f"  funds listed: {len(listed)}; with no stored NAV that day: {len(never)}")
-    step_ = max(1, len(gone) // 5)
-    sample = [(k[0], "was stored before") for k in gone[::step_][:5]]
-    sample += [(p, "never seen") for p in never[::max(1, len(never) // 5)][:5]]
-    for pid, kind in sample:
-        info = {}
-        rows = get_all("/daily-info/nav", {"proj_id": pid, "start_nav_date": (day - dt.timedelta(days=2)).isoformat(),
-                                           "end_nav_date": TODAY.isoformat()}, info)
-        dates = sorted({(r.get("nav_date") or "")[:10] for r in rows})
-        classes = {cls_name(r.get("fund_class_name")) for r in rows}
-        log(f"  {pid} ({kind}): {len(rows)} rows, {len(classes)} classes, dates {dates[0] if dates else '-'} .. "
-            f"{dates[-1] if dates else '-'}, has {day}: {day.isoformat() in dates}")
+def fund_ids():
+    return sorted({r["proj_id"] for r in store.load("profiles", {}).get("rows", []) if r.get("proj_id")})
 
 
 # ---------------------------------------------------------------- factsheet and portfolio
@@ -248,19 +254,19 @@ def main():
     step("fund list", profiles)
     log("Recent NAV")
     recent = list(week_windows(TODAY - dt.timedelta(days=a.days), TODAY))[::-1]
-    step("recent NAV", lambda: navs(recent, deadline, False))
-    step("NAV check", check_nav)
-    step("NAV probe", probe_funds)
+    step("recent NAV by date", lambda: navs_by_date(recent))
+    log("Recent NAV, fund by fund")
+    step("recent NAV by fund", lambda: navs_by_fund(fund_ids(), TODAY - dt.timedelta(days=a.days), deadline))
     for name, fn, every in (("dividends", dividends, 1), ("factsheet", factsheets, 7), ("portfolio", portfolio, 7)):
         if a.refresh or stale(name, every):
             if step(name, fn):
                 stamp(name)
     if a.years:
         log(f"Backfill {a.years} years")
-        done = set(store.load("state", {}).get("weeks", []))
+        done = store.load("state", {}).get("funds_done", {})
+        todo = [p for p in fund_ids() if done.get(p, 0) < a.years]
         start = TODAY - dt.timedelta(days=round(365.25 * a.years) + 14)
-        todo = [w for w in week_windows(start, TODAY) if w[0].isoformat() not in done and (TODAY - w[0]).days > a.days]
-        step("backfill", lambda: navs(todo[::-1], deadline, True))
+        step("backfill", lambda: navs_by_fund(todo, start, deadline, a.years))
     if failed:
         sys.exit("Finished with errors in: " + ", ".join(failed))
 
