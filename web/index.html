@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Fund Screener</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button id="railBtn" class="btn" aria-label="ตัวกรอง">☰</button>
+  <div><h1>Fund Screener</h1><small id="asof">กำลังโหลด…</small></div>
+  <div class="right">
+    <button class="btn" id="cmpBtn">เปรียบเทียบกองทุน <b id="nSel">0</b></button>
+    <button class="btn" id="portBtn">พอร์ต</button>
+    <button class="btn" id="csvBtn">Export CSV</button>
+    <button class="btn" id="themeBtn" aria-label="โหมดสี">◐</button>
+  </div>
+</header>
+<div class="shell">
+  <aside id="rail">
+    <input id="q" type="search" placeholder="รหัส ชื่อกอง ชื่อกองแม่…" autocomplete="off">
+    <label><input type="checkbox" id="prim" checked> หนึ่ง class ต่อกอง</label>
+    <label><input type="checkbox" id="retail" checked> เฉพาะผู้ลงทุนรายย่อย</label>
+    <label>TER สูงสุด <input type="number" id="ter" step="0.1" min="0" placeholder="ไม่จำกัด"></label>
+    <button class="link" id="clear">ล้างตัวกรอง</button>
+    <div id="facets"></div>
+  </aside>
+  <main>
+    <div class="bar"><span id="count"></span></div>
+    <div class="scroll"><table class="grid"><thead id="thead"></thead><tbody id="tbody"></tbody></table></div>
+    <button class="btn more" id="more" hidden>แสดงเพิ่ม</button>
+  </main>
+</div>
+<footer>
+  ที่มา: SEC Open Data (สำนักงาน ก.ล.ต.) · ผลตอบแทนคำนวณจาก NAV และบวกเงินปันผลกลับเท่าที่มีข้อมูล ช่วงเกิน 1 ปีเป็นค่าเฉลี่ยต่อปี ·
+  ข้อมูลไม่ได้ผ่านการตรวจสอบโดยอิสระ ไม่ใช่คำแนะนำการลงทุน ·
+  <a href="data/masters_todo.csv">กองแม่ที่ยังไม่มีข้อมูล (CSV)</a>
+</footer>
+<div id="overlay" hidden>
+  <div class="panel" role="dialog" aria-modal="true">
+    <div class="phead"><h2 id="ptitle"></h2><button class="btn" id="pclose">ปิด</button></div>
+    <div id="pbody"></div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

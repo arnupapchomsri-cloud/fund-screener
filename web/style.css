@@ -1,0 +1,48 @@
+:root{--bg:#fff;--s:#f4f6f8;--line:#dfe4ea;--ink:#141821;--dim:#677284;--acc:#1c5f63;--soft:#e4f0ef;--pos:#16703f;--neg:#b03f2c}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#12151a;--s:#1b2028;--line:#2e353f;--ink:#e6eaef;--dim:#919cab;--acc:#63b5b2;--soft:#173231;--pos:#55bd89;--neg:#e5816a}}
+:root[data-theme=dark]{--bg:#12151a;--s:#1b2028;--line:#2e353f;--ink:#e6eaef;--dim:#919cab;--acc:#63b5b2;--soft:#173231;--pos:#55bd89;--neg:#e5816a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 "IBM Plex Sans Thai",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{margin:0;font-weight:600}h1{font-size:16px}h2{font-size:17px}h3{font-size:13px;margin:18px 0 6px}
+small,.dim{color:var(--dim)}a{color:var(--acc)}
+input,select,button{font:inherit;color:inherit}
+input:not([type=checkbox]),select{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:5px 8px}
+.btn{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:5px 10px;cursor:pointer;white-space:nowrap}
+.btn:hover,.btn.on{border-color:var(--acc);color:var(--acc)}.btn.on{background:var(--soft)}
+.link{background:none;border:0;padding:0;color:var(--acc);cursor:pointer;text-align:left}
+header{display:flex;gap:12px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.right{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+#railBtn{display:none}
+.shell{display:grid;grid-template-columns:240px minmax(0,1fr)}
+aside{background:var(--s);border-right:1px solid var(--line);padding:12px;display:flex;flex-direction:column;gap:8px;height:calc(100vh - 62px);overflow:auto}
+#ter{width:90px}
+details{border-top:1px solid var(--line);padding-top:6px}summary{cursor:pointer;color:var(--dim)}
+.opts{max-height:200px;overflow:auto;display:flex;flex-direction:column}.opts label{font-size:12.5px}
+main{display:flex;flex-direction:column;height:calc(100vh - 62px);min-width:0}
+.bar{padding:6px 12px;color:var(--dim)}
+.scroll{overflow:auto;flex:1}
+table{border-collapse:collapse;font-size:12.5px;width:100%}
+th,td{padding:5px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--s);font-weight:500;color:var(--dim);white-space:nowrap}
+.grid th{position:sticky;top:0;cursor:pointer;z-index:1}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pos{color:var(--pos)}.neg{color:var(--neg)}
+.name{max-width:260px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--dim);font-size:11.5px}
+.code{font-weight:600}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:0 4px;margin:0 3px 2px 0;font-size:11px;color:var(--dim)}
+.more{margin:8px auto}
+footer{padding:12px 16px;border-top:1px solid var(--line);font-size:12px;color:var(--dim)}
+#overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:10;display:flex;justify-content:flex-end}
+#overlay[hidden]{display:none}
+.panel{background:var(--bg);width:min(1100px,100%);height:100%;display:flex;flex-direction:column}
+.phead{display:flex;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.phead button{margin-left:auto}
+#pbody{overflow:auto;padding:12px 16px 40px}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:6px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:6px}
+.card{border:1px solid var(--line);border-radius:6px;padding:6px 8px}.card small{display:block;font-size:11px}
+.wide{overflow-x:auto}
+svg{width:100%;height:auto;display:block}svg text{fill:var(--dim);font-size:11px}svg line{stroke:var(--line)}
+.legend span{margin-right:12px;font-size:12px}.legend i{display:inline-block;width:10px;height:10px;margin-right:4px;border-radius:2px}
+.warn{border:1px solid #b8862b;border-radius:6px;padding:6px 10px;font-size:12.5px;margin:6px 0}
+@media(max-width:800px){main{height:80vh}#railBtn{display:block}.shell{grid-template-columns:1fr}aside{display:none}aside.open{display:flex;position:fixed;inset:0 20% 0 0;height:100%;z-index:5}}
