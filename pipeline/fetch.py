@@ -108,6 +108,33 @@ def check_nav():
             f"stored {len(stored)}; new in this query {len(set(fresh) - stored)}; missing from it {len(stored - set(fresh))}")
 
 
+def probe_funds():
+    """Ask fund by fund for rows that the by-date query leaves out."""
+    log("NAV per-fund probe")
+    monday = TODAY - dt.timedelta(days=TODAY.weekday())
+    day = monday - dt.timedelta(weeks=1) + dt.timedelta(days=2)
+    _, fresh = nav_window((day, day))
+    stored = {k for k in store.load_nav_year(day.year) if k[2] == day.isoformat()}
+    gone = sorted(stored - set(fresh))
+    shown = {k[0] for k in fresh}
+    log(f"  {day}: {len(gone)} rows missing, from {len({k[0] for k in gone})} funds; "
+        f"{len({k[0] for k in gone} - shown)} of those funds are absent altogether")
+    listed = sorted({r["proj_id"] for r in store.load("profiles", {}).get("rows", []) if r.get("proj_id")})
+    never = [p for p in listed if p not in {k[0] for k in stored}]
+    log(f"  funds listed: {len(listed)}; with no stored NAV that day: {len(never)}")
+    step_ = max(1, len(gone) // 5)
+    sample = [(k[0], "was stored before") for k in gone[::step_][:5]]
+    sample += [(p, "never seen") for p in never[::max(1, len(never) // 5)][:5]]
+    for pid, kind in sample:
+        info = {}
+        rows = get_all("/daily-info/nav", {"proj_id": pid, "start_nav_date": (day - dt.timedelta(days=2)).isoformat(),
+                                           "end_nav_date": TODAY.isoformat()}, info)
+        dates = sorted({(r.get("nav_date") or "")[:10] for r in rows})
+        classes = {cls_name(r.get("fund_class_name")) for r in rows}
+        log(f"  {pid} ({kind}): {len(rows)} rows, {len(classes)} classes, dates {dates[0] if dates else '-'} .. "
+            f"{dates[-1] if dates else '-'}, has {day}: {day.isoformat() in dates}")
+
+
 # ---------------------------------------------------------------- factsheet and portfolio
 FACTSHEET = {"fees": "fees", "performance": "performance", "statistics": "statistics",
              "risk": "risk-spectrum", "benchmarks": "benchmarks", "alloc": "asset-allocation",
@@ -223,6 +250,7 @@ def main():
     recent = list(week_windows(TODAY - dt.timedelta(days=a.days), TODAY))[::-1]
     step("recent NAV", lambda: navs(recent, deadline, False))
     step("NAV check", check_nav)
+    step("NAV probe", probe_funds)
     for name, fn, every in (("dividends", dividends, 1), ("factsheet", factsheets, 7), ("portfolio", portfolio, 7)):
         if a.refresh or stale(name, every):
             if step(name, fn):
