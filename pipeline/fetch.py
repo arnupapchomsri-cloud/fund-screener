@@ -3,7 +3,7 @@
   python pipeline/fetch.py                 daily run (recent NAVs; weekly factsheet/portfolio)
   python pipeline/fetch.py --years 10      also backfill 10 years (resumable)
 """
-import argparse, datetime as dt, sys, time
+import argparse, datetime as dt, sys, time, traceback
 from concurrent.futures import ThreadPoolExecutor
 from sec import get_all, ApiError
 import store
@@ -82,6 +82,9 @@ def navs(windows, deadline, mark_done):
             state["weeks"] = sorted(done)
             store.save("state", state)
         log(f"  {batch[-1][0]} .. {batch[0][1]}: {sum(len(r) for _, r in results)} rows")
+        if not mark_done:
+            for a, rows in results:
+                log(f"    week of {a}: {len(rows)} rows, latest NAV date {max((k[2] for k in rows), default='-')}")
     return True
 
 
@@ -152,12 +155,13 @@ def portfolio():
     rows = get_all("/outstanding/portfolio", {"start_period": f"{y}{m + 1:02d}", "end_period": TODAY.strftime("%Y%m")})
     newest = {}
     for r in rows:
-        newest[r.get("proj_id")] = max(newest.get(r.get("proj_id"), ""), r.get("period") or "")
+        pid, period = r.get("proj_id"), str(r.get("period") or "")   # period may be a number or text
+        newest[pid] = max(newest.get(pid, ""), period)
     out = {}
     for r in rows:
         pid = r.get("proj_id")
-        if pid and r.get("period") == newest[pid]:
-            p = out.setdefault(pid, {"asof": r.get("as_of_date") or r.get("period"), "rows": []})
+        if pid and str(r.get("period") or "") == newest[pid]:
+            p = out.setdefault(pid, {"asof": str(r.get("as_of_date") or r.get("period") or ""), "rows": []})
             p["rows"].append([r.get("assetliab_desc") or "", r.get("issue_code") or "", r.get("isin_code") or "",
                               r.get("issuer") or "", store.num(r.get("percent_nav"))])
     keep_if_shrunk("portfolio", out, store.load("portfolio"), len)
@@ -188,8 +192,9 @@ def main():
         try:
             fn()
             return True
-        except ApiError as e:
-            log(f"ERROR in {label}: {e}")
+        except Exception as e:
+            log(f"ERROR in {label}: {e!r}")
+            traceback.print_exc()
             failed.append(label)
             return False
 
