@@ -1,0 +1,80 @@
+name: Update data and website
+
+on:
+  schedule:
+    - cron: "17 3 * * *"    # 10:17 Bangkok
+    - cron: "17 13 * * *"   # 20:17 Bangkok
+  workflow_dispatch:
+    inputs:
+      years:
+        description: "Backfill NAV history (years). Use 10 on the first run, 0 afterwards."
+        default: "0"
+  push:
+    branches: [main]
+    paths: ["web/**", "config/**", "pipeline/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Data lives in a release called "data" so the git history stays small.
+      - name: Restore data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p store
+          tags=$(gh api "repos/$GITHUB_REPOSITORY/releases" --paginate --jq '.[].tag_name')
+          if echo "$tags" | grep -qx data; then
+            count=$(gh release view data --json assets --jq '.assets | length')
+            if [ "$count" -gt 0 ]; then gh release download data --dir store; fi
+          else
+            gh release create data --title "Data store" --notes "Written by the update workflow." --latest=false
+          fi
+
+      - name: Download from SEC
+        id: fetch
+        env:
+          SEC_API_KEY: ${{ secrets.SEC_API_KEY }}
+          YEARS: ${{ github.event.inputs.years || '0' }}
+        run: python pipeline/fetch.py --years "$YEARS"
+
+      - name: Save data
+        if: ${{ !cancelled() && steps.fetch.outcome != 'skipped' }}   # only after a good restore
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob
+          files=(store/*.gz)
+          if [ ${#files[@]} -gt 0 ]; then gh release upload data "${files[@]}" --clobber; fi
+
+      # Publish even if some downloads failed, but never if the stored data could not be restored.
+      - name: Build website
+        id: build
+        if: ${{ !cancelled() && steps.fetch.outcome != 'skipped' }}
+        run: python pipeline/build.py
+
+      - if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        id: deploy
+        uses: actions/deploy-pages@v4
