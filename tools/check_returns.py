@@ -30,7 +30,7 @@ def parse_day(x):
 def main():
     rows = json.loads((DATA / "funds.json").read_text(encoding="utf-8"))["rows"]
     labels, out, skipped = {}, [], {"no_hist": 0, "no_official": 0, "bad_date": 0, "too_short": 0}
-    cache, cov = {}, []
+    cache, cov, keep = {}, [], {}
     for r in rows:
         hp = DATA / "h" / f"{r['k']}.json"
         if not hp.exists():
@@ -72,11 +72,29 @@ def main():
             skipped["too_short"] += 1
             continue
         mine = round((a / b - 1) * 100, 2)
+        if abs(mine - off) > 10:
+            keep[r["code"]] = (days, h["nav"], idx, e)
         out.append({"code": r["code"], "pid": r["pid"], "cls": r["cls"], "name": r["n"], "amc": r["amc"], "end": end.isoformat(),
                     "official_1y": off, "ours_1y": mine, "gap": round(mine - off, 2), "div": r["div"],
                     "jump": r.get("jump"), "nodiv": r.get("nodiv")})
     out.sort(key=lambda x: -abs(x["gap"]))
     OUT.mkdir(exist_ok=True)
+    # NAV around both ends of the 1-year window and the biggest one-day moves, for classes that differ by more than 10 points
+    win = []
+    for code, (days, nav, idx, e) in keep.items():
+        b = metrics.months_back(e, 12)
+        for tag, centre in (("end", e), ("start", b)):
+            for i, d in enumerate(days):
+                if abs(d - centre) <= 7:
+                    win.append({"code": code, "window": tag, "date": dt.date.fromordinal(d).isoformat(), "nav": nav[i], "index": round(idx[i], 4)})
+        moves = sorted(((abs(nav[i] / nav[i - 1] - 1), i) for i in range(1, len(nav)) if days[i] >= b - 30), reverse=True)[:3]
+        for m, i in moves:
+            win.append({"code": code, "window": "big_move", "date": dt.date.fromordinal(days[i]).isoformat(),
+                        "nav": f"{nav[i - 1]} -> {nav[i]}", "index": round(m * 100, 2)})
+    with open(OUT / "nav_window.csv", "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.DictWriter(f, fieldnames=["code", "window", "date", "nav", "index"])
+        w.writeheader()
+        w.writerows(win)
     with open(OUT / "returns_check.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=list(out[0]) if out else ["empty"])
         w.writeheader()
