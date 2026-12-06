@@ -209,7 +209,8 @@ function riskOf(h, span) {
   const perYear = r.length * 365.25 / span;
   let peak = v[0], mdd = 0;
   for (const x of v) { peak = Math.max(peak, x); mdd = Math.min(mdd, x / peak - 1); }
-  return {vol: Math.sqrt(r.reduce((a, b) => a + (b - mean) ** 2, 0) / (r.length - 1) * perYear) * 100, mdd: mdd * 100};
+  return {vol: Math.sqrt(r.reduce((a, b) => a + (b - mean) ** 2, 0) / (r.length - 1) * perYear) * 100, mdd: mdd * 100,
+          ann: ((v.at(-1) / v[0]) ** (365 / span) - 1) * 100};
 }
 
 /* ---------- comparison engine: a column is a weighted list of funds ---------- */
@@ -217,7 +218,7 @@ function riskOf(h, span) {
 async function profile(name, items) {
   items = items.filter(([r, w]) => r && w > 0);
   const total = items.reduce((s, x) => s + x[1], 0) || 1;
-  const col = {name, items, stat: {}, perf: {}, assets: {}, geo: {}, sect: {}, theme: {}, hold: {}, cover: {assets: 0, geo: 0, sect: 0, hold: 0}};
+  const col = {name, items, stat: {}, perf: {}, assets: {}, geo: {}, sect: {}, theme: {}, hold: {}, cover: {assets: 0, geo: 0, sect: 0, hold: 0}, hedge: {}, sec: {}};
   const avg = k => {
     let s = 0, w = 0;
     for (const [r, x] of items) if (has(r[k])) { s += r[k] * x; w += x; }
@@ -238,6 +239,11 @@ async function profile(name, items) {
     if (geo) { col.cover.geo += w; for (const [n, v] of Object.entries(geo)) add(col.geo, n, +v * w); }
     if (m?.sector) { col.cover.sect += w; for (const [n, v] of Object.entries(m.sector)) add(col.sect, n, +v * w); }
     for (const t of r.theme) add(col.theme, t, 100 * w);
+    add(col.hedge, r.hedge || "ไม่ระบุ", 100 * w);
+    for (const k of ["alpha", "tracking_error"]) {
+      const v = parseFloat(d?.stats?.[k]);
+      if (Number.isFinite(v)) { const o = col.sec[k] || (col.sec[k] = {s: 0, w: 0}); o.s += v * w; o.w += w; }
+    }
     const pf = d?.portfolio?.rows;
     const lines = pf?.length ? pf.map(x => [`${x[1] || x[3] || x[2]} · ${x[0]}`, x[4]]) : (d?.top || []);
     if (lines.length) { col.cover.hold += w; for (const [n, v] of lines) if (has(v)) add(col.hold, n, v * w); }
@@ -350,7 +356,7 @@ async function openPortfolio() {
     <div id="sim"></div>
     <h3>พอร์ตที่บันทึกไว้ (เลือกได้สูงสุด 4 เพื่อเปรียบเทียบ)</h3>
     ${list.map((p, n) => `<div class="row"><input type="checkbox" data-pick="${n}"> <b>${esc(p.name)}</b> <small>${p.items.length} กอง</small>
-      <button class="link" data-load="${n}">เปิด</button><button class="link" data-rm="${n}">ลบ</button></div>`).join("") || '<p class="dim">ยังไม่มี</p>'}
+      <button class="link" data-load="${n}">เปิด</button><button class="link" data-copy="${n}">คัดลอก</button><button class="link" data-rm="${n}">ลบ</button></div>`).join("") || '<p class="dim">ยังไม่มี</p>'}
     <div class="row"><label><input type="checkbox" id="withDraft" checked> รวมพอร์ตที่กำลังแก้</label>
       <label><input type="checkbox" id="withSel"> รวมกองที่ติ๊กในตาราง</label><button class="btn" id="pcompare">เปรียบเทียบ</button></div>`);
   const again = () => { persist(); openPortfolio(); };
@@ -383,6 +389,11 @@ async function openPortfolio() {
     const d = e.target.dataset;
     if (d.del != null) { draft.items.splice(+d.del, 1); again(); }
     if (d.load != null) { draft = structuredClone(saved()[+d.load]); again(); }
+    if (d.copy != null) {
+      const src = saved()[+d.copy], names = new Set(saved().map(p => p.name));
+      let name = src.name + " (สำเนา)"; while (names.has(name)) name += " (สำเนา)";
+      store.set("portfolios", saved().concat([{...structuredClone(src), name}])); openPortfolio();
+    }
     if (d.rm != null && confirm("ลบพอร์ตนี้?")) { store.set("portfolios", saved().filter((_, n) => n !== +d.rm)); openPortfolio(); }
     if (d.range) simulate(+d.range);
   };
@@ -402,11 +413,22 @@ async function simulate(span) {
   if (!el) return;
   if (!items.length) return void (el.innerHTML = "");
   const [col, h] = await Promise.all([profile(draft.name || "พอร์ต", items), series(items)]);
+  const rf = store.get("rf", 2);
+  const r1 = riskOf(h, 365), r3 = riskOf(h, 1096);
+  const sharpe = o => has(o?.vol) && o.vol > 0 ? (o.ann - rf) / o.vol : null;
+  const secAvg = k => col.sec[k] ? col.sec[k].s / col.sec[k].w : null;
+  const secCov = k => col.sec[k] ? col.sec[k].w : 0;
   const card = (l, o) => `<div class="card"><small>${l}</small>${pct(o?.v)}${o && o.cover < .999 ? `<small>มีข้อมูล ${fmt(o.cover * 100, 0)}%</small>` : ""}</div>`;
   const mix = (t, o, cov) => `<h3>${t}${cov != null ? ` <small>(มีข้อมูล ${fmt(cov * 100, 0)}%)</small>` : ""}</h3>${table(["", "%"], Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, 12).map(([k, v]) => [esc(k), fmt(v)]))}`;
-  el.innerHTML = `<div class="cards"><div class="card"><small>TER</small>${num(col.stat.ter?.v)}</div>${PERIODS.slice(2).map(([k, l]) => card(l, col.perf[k])).join("")}<div class="card"><small>Vol 1Y</small>${num(col.risk1.vol)}</div><div class="card"><small>MDD 3Y</small>${pct(col.risk3.mdd)}</div></div>
+  el.innerHTML = `<div class="cards"><div class="card"><small>TER</small>${num(col.stat.ter?.v)}</div>${PERIODS.slice(2).map(([k, l]) => card(l, col.perf[k])).join("")}<div class="card"><small>Vol 1Y</small>${num(col.risk1.vol)}</div><div class="card"><small>MDD 3Y</small>${pct(col.risk3.mdd)}</div>
+    <div class="card"><small>Sharpe 1Y</small>${num(sharpe(r1))}</div><div class="card"><small>Sharpe 3Y</small>${num(sharpe(r3))}</div>
+    <div class="card"><small>Alpha (ถ่วงน้ำหนัก)</small>${num(secAvg("alpha"))}${secCov("alpha") && secCov("alpha") < .999 ? `<small>มีข้อมูล ${fmt(secCov("alpha") * 100, 0)}%</small>` : ""}</div>
+    <div class="card"><small>Tracking error (ถ่วงน้ำหนัก)</small>${num(secAvg("tracking_error"))}${secCov("tracking_error") && secCov("tracking_error") < .999 ? `<small>มีข้อมูล ${fmt(secCov("tracking_error") * 100, 0)}%</small>` : ""}</div></div>
+    <div class="row"><label>Risk-free <input type="number" id="rf" step="0.1" style="width:70px" value="${rf}">% ต่อปี (ใช้คำนวณ Sharpe)</label></div>
+    <small class="dim">Sharpe = (ผลตอบแทนต่อปี − Risk-free) ÷ ความผันผวน คำนวณจาก NAV ของพอร์ตที่ปรับน้ำหนักรายวัน · Alpha และ Tracking error เป็นค่าเฉลี่ยถ่วงน้ำหนักของตัวเลขที่แต่ละกองรายงานใน factsheet ไม่ใช่ค่าของพอร์ตจริงเทียบ benchmark</small>
     <h3>ทดสอบย้อนหลังจาก NAV (ปรับน้ำหนักทุกวัน)</h3>${rangeButtons(span)}${chart(rebased([{name: draft.name || "พอร์ต", h}], span), "%")}
-    ${mix("สินทรัพย์", col.assets, col.cover.assets)}${mix("ประเทศ", col.geo, col.cover.geo)}${mix("กลุ่มธุรกิจ", col.sect, col.cover.sect)}${mix("หลักทรัพย์รวมสูงสุด", col.hold, col.cover.hold)}`;
+    ${mix("การป้องกันค่าเงิน", col.hedge)}${mix("สินทรัพย์", col.assets, col.cover.assets)}${mix("ประเทศ", col.geo, col.cover.geo)}${mix("กลุ่มธุรกิจ", col.sect, col.cover.sect)}${mix("หลักทรัพย์รวมสูงสุด", col.hold, col.cover.hold)}`;
+  $("#rf").onchange = e => { store.set("rf", Math.max(0, +e.target.value || 0)); simulate(span); };
 }
 
 /* ---------- start ---------- */
