@@ -77,3 +77,37 @@ def compute(days, idx):
             worst = min(worst, v / peak - 1)
         out["mdd" + key] = round(worst * 100, 2)
     return out
+
+
+def _one_year(fund):
+    for label, value in fund.items():
+        if value is not None and "".join(str(label).split()).lower() in ("1year", "1y", "1ปี", "12เดือน"):
+            return value
+    return None
+
+
+def borrow_payouts(days, navs, official, as_of, candidates, min_gain=1.0, max_gap=3.0):
+    """Pick the sibling class whose payouts make our 1-year return closest to the AMC figure.
+    Returns (class name, payouts) or None. Only used when the class has no payouts of its own."""
+    target = _one_year(official or {})
+    try:
+        end = dt.date.fromisoformat(str(as_of)[:10]).toordinal()
+    except ValueError:
+        return None
+    if target is None or not candidates:
+        return None
+
+    def gap(div):
+        idx = total_return_index(days, navs, div)
+        a, b = value_at(days, idx, end), value_at(days, idx, months_back(end, 12))
+        if not a or not b or days[0] > months_back(end, 12):
+            return None
+        return abs((a / b - 1) * 100 - target)
+
+    base = gap({})
+    if base is None:
+        return None
+    best = min(((gap(v), c, v) for c, v in candidates.items() if gap(v) is not None), default=None, key=lambda x: x[0])
+    if best and best[0] <= max_gap and base - best[0] >= min_gain:
+        return best[1], best[2]
+    return None
