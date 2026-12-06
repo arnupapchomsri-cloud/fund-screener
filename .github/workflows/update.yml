@@ -71,6 +71,18 @@ jobs:
         if: ${{ !cancelled() && steps.fetch.outcome != 'skipped' }}
         run: python pipeline/build.py
 
+      - name: Check returns against AMC figures (diagnostic only)
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        continue-on-error: true
+        run: python tools/check_returns.py
+
+      - if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: returns-check
+          path: site_check
+
       - if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         uses: actions/upload-pages-artifact@v3
         with:
