@@ -178,12 +178,24 @@ def build():
                                         if str(u).startswith("https://")), "")
             if h:
                 days, navs, aum = h
+                if pays and not payouts:
+                    # The dividend feed sometimes files payouts under a sibling class name (e.g. HIDIV-D for HIDIV-SSF).
+                    # Borrow them only when that brings our 1-year return clearly closer to the AMC's own figure.
+                    try:
+                        borrowed = metrics.borrow_payouts(days, navs, perf.get("fund", {}), cd.get("perfAsof"),
+                                                          {c: v for (q, c), v in divs.items() if q == pid and c != cls})
+                    except Exception as e:                 # never let a repair break the build
+                        print(f"  payout repair skipped for {pid}/{cls}: {e!r}")
+                        borrowed = None
+                    if borrowed:
+                        payouts = borrowed[1]
+                        cd["divFrom"] = borrowed[0]
                 idx = metrics.total_return_index(days, navs, payouts)
                 m = metrics.compute(days, idx)
                 jumps = sum(1 for i in range(1, len(idx)) if abs(idx[i] / idx[i - 1] - 1) > 0.35)
                 row.update(m)
                 row.update(nav=round(navs[-1], 4), date=dt.date.fromordinal(days[-1]).isoformat(), aum=aum,
-                           old=latest_day - days[-1] > 14, jump=jumps > 0, nodiv=pays and not payouts)
+                           old=latest_day - days[-1] > 14, jump=jumps > 0, nodiv=pays and not payouts, divfix=bool(cd.get("divFrom")))
                 dump(SITE / "data" / "h" / f"{key}.json",
                      {"d0": days[0], "d": [days[i] - days[i - 1] for i in range(1, len(days))],
                       "nav": [round(v, 4) for v in navs],
