@@ -8,6 +8,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
 import metrics  # noqa: E402
+import store  # noqa: E402
 
 DATA = Path("site/data")
 OUT = Path("site_check")
@@ -29,12 +30,21 @@ def parse_day(x):
 def main():
     rows = json.loads((DATA / "funds.json").read_text(encoding="utf-8"))["rows"]
     labels, out, skipped = {}, [], {"no_hist": 0, "no_official": 0, "bad_date": 0, "too_short": 0}
-    cache = {}
+    cache, cov = {}, []
     for r in rows:
         hp = DATA / "h" / f"{r['k']}.json"
         if not hp.exists():
             skipped["no_hist"] += 1
+            cov.append({"code": r["code"], "k": r["k"], "pid": r["pid"], "cls": r["cls"], "name": r["n"], "amc": r["amc"],
+                        "points": 0, "first": "", "last": "", "max_gap_days": "", "nav_in_table": r.get("nav", "")})
             continue
+        hh = json.loads(hp.read_text(encoding="utf-8"))
+        dd = [hh["d0"]]
+        for g in hh["d"]:
+            dd.append(dd[-1] + g)
+        cov.append({"code": r["code"], "k": r["k"], "pid": r["pid"], "cls": r["cls"], "name": r["n"], "amc": r["amc"],
+                    "points": len(dd), "first": dt.date.fromordinal(dd[0]).isoformat(), "last": dt.date.fromordinal(dd[-1]).isoformat(),
+                    "max_gap_days": max(hh["d"]) if hh["d"] else 0, "nav_in_table": r.get("nav", "")})
         sp = DATA / "s" / f"{r['pid']}.json"
         if r["pid"] not in cache:
             cache[r["pid"]] = json.loads(sp.read_text(encoding="utf-8")) if sp.exists() else {}
@@ -71,7 +81,36 @@ def main():
         w = csv.DictWriter(f, fieldnames=list(out[0]) if out else ["empty"])
         w.writeheader()
         w.writerows(out)
+    cov.sort(key=lambda x: (x["points"], x["code"]))
+    with open(OUT / "nav_coverage.csv", "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.DictWriter(f, fieldnames=list(cov[0]) if cov else ["empty"])
+        w.writeheader()
+        w.writerows(cov)
+    short = [c for c in cov if 0 < c["points"] < 250]
+    print(f"NAV history: none={skipped['no_hist']}, under 250 points={len(short)}, total rows={len(cov)}")
     (OUT / "period_labels.json").write_text(json.dumps(labels, ensure_ascii=False, indent=1), encoding="utf-8")
+    # why do dividend-paying classes have no payouts? compare class names in the dividend feed with ours
+    try:
+        dv = store.load("dividends", []) or []
+    except Exception as e:  # diagnostic only
+        dv, _ = [], print("dividends not loadable:", e)
+    by_pid = {}
+    for d in dv:
+        by_pid.setdefault(d.get("proj_id"), []).append(d)
+    dbg = []
+    for r in rows:
+        if r.get("div") == "Dividend" and r.get("nodiv"):
+            ds = by_pid.get(r["pid"], [])
+            dbg.append({"code": r["code"], "pid": r["pid"], "cls": r["cls"], "rows_for_pid": len(ds),
+                        "class_names_in_feed": "|".join(sorted({str(d.get("class_abbr_name")) for d in ds}))[:80],
+                        "latest_book_close": max((str(d.get("book_close_date"))[:10] for d in ds), default=""),
+                        "feed_total": len(dv)})
+    with open(OUT / "dividend_debug.csv", "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.DictWriter(f, fieldnames=list(dbg[0]) if dbg else ["empty"])
+        w.writeheader()
+        w.writerows(dbg)
+    print(f"dividend feed rows: {len(dv)}; dividend classes without payouts: {len(dbg)}; "
+          f"with feed rows for the same fund: {sum(1 for x in dbg if x['rows_for_pid'])}")
     bad = [x for x in out if abs(x["gap"]) > THRESH]
     print(f"compared {len(out)} classes; gap > {THRESH} pts: {len(bad)}; skipped: {skipped}")
     print("period labels seen:", dict(sorted(labels.items(), key=lambda x: -x[1])[:12]))
