@@ -192,6 +192,11 @@ def build():
                         cd["divFrom"] = borrowed[0]
                 idx = metrics.total_return_index(days, navs, payouts)
                 m = metrics.compute(days, idx)
+                # AMC sometimes files 0.00 for 1 year while the fund is clearly older (e.g. SW-A); drop that placeholder.
+                for period, value in list(perf.get("fund", {}).items()):
+                    if value == 0 and metrics._one_year({period: value}) is not None and abs(m.get("y1") or 0) > 5:
+                        for kind in perf.values():
+                            kind.pop(period, None)
                 jumps = sum(1 for i in range(1, len(idx)) if abs(idx[i] / idx[i - 1] - 1) > 0.35)
                 row.update(m)
                 row.update(nav=round(navs[-1], 4), date=dt.date.fromordinal(days[-1]).isoformat(), aum=aum,
