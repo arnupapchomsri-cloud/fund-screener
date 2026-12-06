@@ -1,1 +1,3026 @@
-{}
+{
+ "ishares msci acwi etf": {
+  "sector": {
+   "Information Technology": 29.48,
+   "Financials": 17.04,
+   "Industrials": 10.28,
+   "Health Care": 9.53,
+   "Consumer Discretionary": 9.06,
+   "Communication": 7.32,
+   "Consumer Staples": 5.18,
+   "Energy": 4.05,
+   "Materials": 3.6,
+   "Utilities": 2.48,
+   "Real Estate": 1.59,
+   "Cash/Derivatives": 0.38
+  },
+  "benchmark": "MSCI All Country World Index (Net)",
+  "asof": "กลุ่มธุรกิจ 2026-11-09 / ประเทศ 2026-08-31",
+  "source": "https://www.ishares.com/us/products/239600/ishares-msci-acwi-etf-acwi",
+  "country": {
+   "United States": 63.5,
+   "Japan": 5.09,
+   "Taiwan": 3.24,
+   "Canada": 3.04,
+   "United Kingdom": 2.99,
+   "South Korea": 2.46,
+   "China": 2.42,
+   "Switzerland": 2.27,
+   "Germany": 1.89,
+   "France": 1.85,
+   "Other": 11.25
+  }
+ },
+ "ishares core sp 500 etf": {
+  "sector": {
+   "Information Technology": 37.86,
+   "Financials": 11.97,
+   "Health Care": 9.87,
+   "Communication": 9.14,
+   "Consumer Discretionary": 8.88,
+   "Industrials": 7.96,
+   "Consumer Staples": 4.88,
+   "Energy": 3.84,
+   "Utilities": 2.03,
+   "Real Estate": 1.76,
+   "Materials": 1.69,
+   "Cash/Derivatives": 0.11
+  },
+  "benchmark": "S&P 500 Index",
+  "asof": "กลุ่มธุรกิจ 2026-10-23 / ประเทศ 2026-09-30",
+  "source": "https://www.ishares.com/us/products/239726/ivv",
+  "country": {
+   "United States": 99.38,
+   "Switzerland": 0.24,
+   "China": 0.09,
+   "Mexico": 0.06,
+   "Ireland": 0.04,
+   "United Kingdom": 0.03,
+   "Other": 0.16
+  }
+ },
+ "invesco qqq trust series 1": {
+  "country": {
+   "United States": 97.35,
+   "Canada": 0.97,
+   "Netherlands": 0.79,
+   "Brazil": 0.37,
+   "China": 0.28,
+   "United Kingdom": 0.24
+  },
+  "benchmark": "Nasdaq-100 Index",
+  "asof": "2026-11-30",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/mutualfunds/portfolio.asp?symbol=qqq"
+ },
+ "vaneck semiconductor etf": {
+  "country": {
+   "United States": 78.56,
+   "Taiwan": 9.58,
+   "Netherlands": 5.79,
+   "South Korea": 4.14,
+   "United Kingdom": 0.93,
+   "Switzerland": 0.93,
+   "Other/Cash": 0.07
+  },
+  "benchmark": "MVIS US Listed Semiconductor 25 Index",
+  "asof": "ประเทศ 2026-10-31 / กลุ่มธุรกิจ 2026-02-01",
+  "source": "https://www.vaneck.com/etf/equity/smh/overview",
+  "sector": {
+   "Information Technology": 100.0
+  }
+ },
+ "ishares msci south korea etf": {
+  "country": {
+   "South Korea": 98.37,
+   "Other": 1.63
+  },
+  "benchmark": "MSCI Korea 25/50 Index (Net)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=ewy",
+  "sector": {
+   "Information Technology": 49.5,
+   "Industrials": 18.3,
+   "Financials": 12.6,
+   "Consumer Discretionary": 6.1,
+   "Health Care": 3.9,
+   "Communication": 3.6,
+   "Consumer Staples": 2.8,
+   "Materials": 1.6,
+   "Energy": 1.2,
+   "Utilities": 0.4
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ ไม่ระบุวันที่"
+ },
+ "ishares expanded tech sector etf": {
+  "sector": {
+   "Information Technology": 83.1,
+   "Communication": 14.55,
+   "Other": 2.35
+  },
+  "benchmark": "S&P North American Expanded Technology Sector Index",
+  "asof": "2026-12-03 (รวมกลุ่มย่อย 12 รายการที่หน้าเว็บแสดง = 97.65% ที่เหลือใส่ Other; แก้จากข้อมูลเดิมที่ใช้กอง IGV ผิดตัว)",
+  "source": "https://www.ishares.com/us/products/239769/ishares-north-american-tech-etf"
+ },
+ "spdr gold trust": {
+  "sector": {
+   "Gold (commodity)": 100.0
+  },
+  "benchmark": "LBMA Gold Price PM",
+  "source": "https://www.ssga.com/us/en/individual/etfs/spdr-gold-trust-gld"
+ },
+ "jpmorgan china": {
+  "country": {
+   "China": 100.0
+  },
+  "source": "https://am.jpmorgan.com/gb/en/asset-management/adv/products/jpm-china-a-acc-usd-lu0210526637",
+  "sector": {
+   "Consumer Discretionary": 24.7,
+   "Financials": 18.0,
+   "Information Technology": 16.5,
+   "Communication": 14.8,
+   "Industrials": 12.3,
+   "Health Care": 3.9,
+   "Consumer Staples": 3.9,
+   "Materials": 3.8,
+   "Energy": 1.2,
+   "Utilities": 0.8,
+   "Cash": 0.1
+  },
+  "benchmark": "MSCI China 10/40 Index (Total Return Net)",
+  "asof": "กลุ่มธุรกิจ 2026-10-31 / ประเทศ ตามนโยบายกอง (ลงทุนในจีน)"
+ },
+ "ishares msci world etf": {
+  "country": {
+   "United States": 72.47,
+   "Japan": 5.89,
+   "United Kingdom": 3.32,
+   "Canada": 3.3,
+   "Switzerland": 2.45,
+   "Germany": 2.05,
+   "France": 1.99,
+   "Australia": 1.54,
+   "Netherlands": 1.48,
+   "Spain": 0.92,
+   "Other": 4.59
+  },
+  "sector": {
+   "Information Technology": 31.9,
+   "Financials": 15.8,
+   "Industrials": 10.7,
+   "Health Care": 9.2,
+   "Consumer Discretionary": 8.4,
+   "Communication": 8.1,
+   "Consumer Staples": 4.8,
+   "Energy": 4.0,
+   "Materials": 3.2,
+   "Utilities": 2.3,
+   "Real Estate": 1.5,
+   "Other": 0.1
+  },
+  "benchmark": "MSCI World Index (Net)",
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2025-12-30",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=urth"
+ },
+ "invesco nasdaq 100 etf": {
+  "country": {
+   "United States": 97.32,
+   "Canada": 0.9,
+   "Netherlands": 0.88,
+   "Brazil": 0.37,
+   "China": 0.22,
+   "United Kingdom": 0.19,
+   "Other": 0.12
+  },
+  "sector": {
+   "Information Technology": 62.2,
+   "Communication": 12.3,
+   "Consumer Discretionary": 10.4,
+   "Consumer Staples": 5.7,
+   "Health Care": 3.9,
+   "Industrials": 2.8,
+   "Utilities": 1.0,
+   "Materials": 1.0,
+   "Energy": 0.5,
+   "Financials": 0.2
+  },
+  "benchmark": "Nasdaq-100 Index",
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2025-12-19",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=qqqm"
+ },
+ "ishares semiconductor etf": {
+  "country": {
+   "United States": 89.18,
+   "Taiwan": 4.73,
+   "South Korea": 2.9,
+   "Netherlands": 1.45,
+   "Israel": 0.95,
+   "Singapore": 0.45,
+   "Other": 0.34
+  },
+  "sector": {
+   "Information Technology": 100.0
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ 2026-07-31",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=soxx"
+ },
+ "invesco china technology etf": {
+  "country": {
+   "China": 99.34,
+   "Singapore": 0.66
+  },
+  "sector": {
+   "Information Technology": 48.6,
+   "Consumer Discretionary": 25.0,
+   "Communication": 24.9,
+   "Industrials": 0.7,
+   "Financials": 0.6,
+   "Materials": 0.2
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ 2026-02-27; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=cqqq",
+  "benchmark": "FTSE China Incl A 25% Technology Capped Index"
+ },
+ "spdr sp 500 etf trust": {
+  "country": {
+   "United States": 99.29,
+   "Switzerland": 0.24,
+   "China": 0.09,
+   "Mexico": 0.06,
+   "Ireland": 0.04,
+   "United Kingdom": 0.03,
+   "Other": 0.25
+  },
+  "sector": {
+   "Information Technology": 39.9,
+   "Financials": 11.4,
+   "Communication": 9.8,
+   "Health Care": 9.3,
+   "Consumer Discretionary": 8.6,
+   "Industrials": 7.9,
+   "Consumer Staples": 4.4,
+   "Energy": 3.4,
+   "Utilities": 1.9,
+   "Materials": 1.7,
+   "Real Estate": 1.7
+  },
+  "benchmark": "S&P 500 Index",
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-01-26",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=spy"
+ },
+ "spdr sp 500 etf": {
+  "country": {
+   "United States": 99.29,
+   "Switzerland": 0.24,
+   "China": 0.09,
+   "Mexico": 0.06,
+   "Ireland": 0.04,
+   "United Kingdom": 0.03,
+   "Other": 0.25
+  },
+  "sector": {
+   "Information Technology": 39.9,
+   "Financials": 11.4,
+   "Communication": 9.8,
+   "Health Care": 9.3,
+   "Consumer Discretionary": 8.6,
+   "Industrials": 7.9,
+   "Consumer Staples": 4.4,
+   "Energy": 3.4,
+   "Utilities": 1.9,
+   "Materials": 1.7,
+   "Real Estate": 1.7
+  },
+  "benchmark": "S&P 500 Index",
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-01-26",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=spy"
+ },
+ "spdr trust": {
+  "country": {
+   "United States": 99.29,
+   "Switzerland": 0.24,
+   "China": 0.09,
+   "Mexico": 0.06,
+   "Ireland": 0.04,
+   "United Kingdom": 0.03,
+   "Other": 0.25
+  },
+  "sector": {
+   "Information Technology": 39.9,
+   "Financials": 11.4,
+   "Communication": 9.8,
+   "Health Care": 9.3,
+   "Consumer Discretionary": 8.6,
+   "Industrials": 7.9,
+   "Consumer Staples": 4.4,
+   "Energy": 3.4,
+   "Utilities": 1.9,
+   "Materials": 1.7,
+   "Real Estate": 1.7
+  },
+  "benchmark": "S&P 500 Index",
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-01-26",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=spy"
+ },
+ "state street spdr sp 500 etf trust": {
+  "country": {
+   "United States": 99.29,
+   "Switzerland": 0.24,
+   "China": 0.09,
+   "Mexico": 0.06,
+   "Ireland": 0.04,
+   "United Kingdom": 0.03,
+   "Other": 0.25
+  },
+  "sector": {
+   "Information Technology": 39.9,
+   "Financials": 11.4,
+   "Communication": 9.8,
+   "Health Care": 9.3,
+   "Consumer Discretionary": 8.6,
+   "Industrials": 7.9,
+   "Consumer Staples": 4.4,
+   "Energy": 3.4,
+   "Utilities": 1.9,
+   "Materials": 1.7,
+   "Real Estate": 1.7
+  },
+  "benchmark": "S&P 500 Index",
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-01-26",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=spy"
+ },
+ "ishares sp 500 information technology sector etf": {
+  "country": {
+   "United States": 76.54,
+   "Taiwan": 6.99,
+   "South Korea": 5.76,
+   "Japan": 3.6,
+   "Netherlands": 2.48,
+   "Germany": 1.22,
+   "Canada": 1.16,
+   "China": 0.54,
+   "Sweden": 0.23,
+   "Finland": 0.19,
+   "Other": 1.29
+  },
+  "sector": {
+   "Information Technology": 100.0
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ 2026-07-31",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=ixn"
+ },
+ "first trust nasdaq clean edge smart grid infrastructure index": {
+  "country": {
+   "United States": 44.96,
+   "United Kingdom": 10.21,
+   "France": 9.93,
+   "Switzerland": 8.12,
+   "Italy": 6.62,
+   "Brazil": 3.3,
+   "South Korea": 3.23,
+   "Canada": 2.44,
+   "Spain": 2.16,
+   "Taiwan": 2.0,
+   "Other": 7.03
+  },
+  "sector": {
+   "Industrials": 59.2,
+   "Utilities": 20.9,
+   "Information Technology": 14.3,
+   "Consumer Discretionary": 5.6
+  },
+  "asof": "กลุ่มธุรกิจ 2025-02-03 (เก่า) / ประเทศ ไม่ระบุวันที่; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=grid",
+  "benchmark": "Nasdaq Clean Edge Smart Grid Infrastructure Index"
+ },
+ "vaneck rare earth and strategic metals etf": {
+  "country": {
+   "China": 30.47,
+   "Australia": 26.76,
+   "United States": 18.32,
+   "Chile": 8.47,
+   "Canada": 6.16,
+   "Taiwan": 2.55,
+   "Netherlands": 2.44,
+   "Switzerland": 1.56,
+   "France": 1.43,
+   "Hong Kong": 0.79,
+   "Other": 1.05
+  },
+  "sector": {
+   "Materials": 100.0
+  },
+  "asof": "ประเทศ 2026-11-28 / กลุ่มธุรกิจ 2026-05-01; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=remx",
+  "benchmark": "MVIS Global Rare Earth/Strategic Metals Index (MVREMXTR)"
+ },
+ "vanguard total world stock etf": {
+  "country": {
+   "United States": 61.56,
+   "Japan": 5.97,
+   "Taiwan": 3.44,
+   "United Kingdom": 2.91,
+   "Canada": 2.89,
+   "China": 2.65,
+   "South Korea": 2.5,
+   "Switzerland": 2.03,
+   "Germany": 1.69,
+   "France": 1.65,
+   "Other": 12.71
+  },
+  "sector": {
+   "Information Technology": 31.47,
+   "Financials": 16.08,
+   "Industrials": 11.19,
+   "Health Care": 8.59,
+   "Consumer Discretionary": 8.49,
+   "Communication": 7.29,
+   "Consumer Staples": 4.4,
+   "Materials": 4.1,
+   "Energy": 4.0,
+   "Utilities": 2.3,
+   "Real Estate": 2.1
+  },
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-02-27; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=vt",
+  "benchmark": "FTSE Global All Cap Index"
+ },
+ "invesco sp 500 momentum etf": {
+  "country": {
+   "United States": 99.28,
+   "Switzerland": 0.52,
+   "Mexico": 0.2
+  },
+  "sector": {
+   "Information Technology": 54.7,
+   "Health Care": 10.4,
+   "Communication": 8.7,
+   "Industrials": 7.4,
+   "Financials": 6.5,
+   "Energy": 5.6,
+   "Consumer Staples": 2.5,
+   "Real Estate": 2.1,
+   "Consumer Discretionary": 1.2,
+   "Materials": 0.6,
+   "Utilities": 0.2,
+   "Other": 0.1
+  },
+  "benchmark": "S&P 500 Momentum Index",
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2025-12-19",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=spmo"
+ },
+ "ishares india 50 etf": {
+  "country": {
+   "India": 100.0
+  },
+  "sector": {
+   "Financials": 39.2,
+   "Consumer Discretionary": 11.2,
+   "Energy": 9.1,
+   "Industrials": 8.3,
+   "Information Technology": 7.9,
+   "Materials": 6.5,
+   "Consumer Staples": 5.4,
+   "Communication": 5.4,
+   "Health Care": 4.5,
+   "Utilities": 2.4,
+   "Other": 0.1
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ 2026-07-31",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=indy"
+ },
+ "ishares msci global gold miners etf": {
+  "country": {
+   "Canada": 54.38,
+   "United States": 25.39,
+   "South Africa": 7.68,
+   "Australia": 7.25,
+   "United Kingdom": 2.55,
+   "Hong Kong": 1.17,
+   "China": 1.01,
+   "Turkey": 0.32,
+   "Other": 0.25
+  },
+  "sector": {
+   "Materials": 100.0
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ 2025-12-30",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=ring"
+ },
+ "ishares msci taiwan etf": {
+  "country": {
+   "Taiwan": 97.45,
+   "United States": 2.31,
+   "Other": 0.24
+  },
+  "sector": {
+   "Information Technology": 75.42,
+   "Financials": 14.29,
+   "Materials": 3.8,
+   "Industrials": 2.8,
+   "Communication": 1.6,
+   "Consumer Staples": 0.9,
+   "Health Care": 0.8,
+   "Consumer Discretionary": 0.4
+  },
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ ไม่ระบุวันที่",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=ewt"
+ },
+ "ishares msci india etf": {
+  "country": {
+   "India": 99.68,
+   "Other": 0.32
+  },
+  "sector": {
+   "Financials": 31.57,
+   "Consumer Discretionary": 12.89,
+   "Industrials": 9.99,
+   "Materials": 7.69,
+   "Energy": 7.69,
+   "Information Technology": 7.49,
+   "Health Care": 7.09,
+   "Communication": 5.19,
+   "Consumer Staples": 5.0,
+   "Utilities": 3.9,
+   "Real Estate": 1.5
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ 2025-12-30",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=inda"
+ },
+ "ishares russell 2000 etf": {
+  "country": {
+   "United States": 97.33,
+   "Brazil": 0.57,
+   "Switzerland": 0.33,
+   "Puerto Rico": 0.3,
+   "Canada": 0.23,
+   "Cameroon": 0.16,
+   "Marshall Islands": 0.14,
+   "United Kingdom": 0.13,
+   "Taiwan": 0.1,
+   "Singapore": 0.07,
+   "Other": 0.64
+  },
+  "sector": {
+   "Health Care": 20.48,
+   "Financials": 18.98,
+   "Industrials": 13.89,
+   "Information Technology": 13.89,
+   "Consumer Discretionary": 8.89,
+   "Energy": 6.79,
+   "Real Estate": 5.69,
+   "Materials": 4.2,
+   "Utilities": 2.8,
+   "Communication": 2.4,
+   "Consumer Staples": 2.0
+  },
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-07-31",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=iwm"
+ },
+ "state street financial select sector spdr etf": {
+  "country": {
+   "United States": 98.19,
+   "Switzerland": 1.51,
+   "Other": 0.3
+  },
+  "sector": {
+   "Financials": 100.0
+  },
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-01-31; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=xlf",
+  "benchmark": "Financial Select Sector Index"
+ },
+ "state street technology select sector spdr etf": {
+  "country": {
+   "United States": 99.29,
+   "China": 0.42,
+   "Mexico": 0.19,
+   "Other": 0.1
+  },
+  "sector": {
+   "Information Technology": 100.0
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ 2026-01-31; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=xlk",
+  "benchmark": "Technology Select Sector Index"
+ },
+ "state street health care select sector spdr etf": {
+  "country": {
+   "United States": 99.57,
+   "Other": 0.43
+  },
+  "sector": {
+   "Health Care": 100.0
+  },
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-01-31; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=xlv",
+  "benchmark": "Health Care Select Sector Index"
+ },
+ "state street energy select sector spdr etf": {
+  "country": {
+   "United States": 99.61,
+   "Other": 0.39
+  },
+  "sector": {
+   "Energy": 100.0
+  },
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-01-31; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=xle",
+  "benchmark": "Energy Select Sector Index"
+ },
+ "state street utilities select sector spdr etf": {
+  "country": {
+   "United States": 99.62,
+   "Other": 0.38
+  },
+  "sector": {
+   "Utilities": 100.0
+  },
+  "asof": "ประเทศ/กลุ่มธุรกิจ ราว 2025-12-31; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=xlu",
+  "benchmark": "Utilities Select Sector Index"
+ },
+ "spdr dow jones industrial average etf trust": {
+  "country": {
+   "United States": 99.7,
+   "Other": 0.3
+  },
+  "sector": {
+   "Financials": 26.27,
+   "Information Technology": 19.08,
+   "Industrials": 15.98,
+   "Health Care": 13.99,
+   "Consumer Discretionary": 9.29,
+   "Communication": 5.29,
+   "Consumer Staples": 3.9,
+   "Materials": 3.8,
+   "Energy": 2.4
+  },
+  "benchmark": "Dow Jones Industrial Average",
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-02-25; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=dia"
+ },
+ "schwab u dividend equity etf": {
+  "country": {
+   "United States": 99.35,
+   "Sweden": 0.19,
+   "Puerto Rico": 0.05,
+   "Other": 0.41
+  },
+  "sector": {
+   "Consumer Staples": 19.8,
+   "Health Care": 18.8,
+   "Energy": 15.6,
+   "Information Technology": 12.6,
+   "Industrials": 11.2,
+   "Financials": 9.3,
+   "Consumer Discretionary": 6.5,
+   "Communication": 6.0,
+   "Utilities": 0.1,
+   "Other": 0.1
+  },
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-10-03; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=schd",
+  "benchmark": "Dow Jones U.S. Dividend 100 Index"
+ },
+ "schwab u large cap growth etf": {
+  "country": {
+   "United States": 99.65,
+   "China": 0.16,
+   "Other": 0.19
+  },
+  "sector": {
+   "Information Technology": 54.1,
+   "Communication": 13.5,
+   "Consumer Discretionary": 10.2,
+   "Industrials": 7.3,
+   "Health Care": 6.3,
+   "Financials": 4.8,
+   "Consumer Staples": 1.1,
+   "Materials": 0.9,
+   "Energy": 0.7,
+   "Utilities": 0.4,
+   "Other": 0.7
+  },
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-10-03; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=schg",
+  "benchmark": "Dow Jones U.S. Large-Cap Growth Total Stock Market Index"
+ },
+ "vanguard real estate etf": {
+  "country": {
+   "United States": 98.97,
+   "Other": 1.03
+  },
+  "sector": {
+   "Real Estate": 100.0
+  },
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-05-28; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=vnq",
+  "benchmark": "MSCI US Investable Market Real Estate 25/50 Index"
+ },
+ "vanguard total international stock etf": {
+  "country": {
+   "Japan": 15.7,
+   "Taiwan": 9.06,
+   "Canada": 7.59,
+   "United Kingdom": 7.49,
+   "China": 6.69,
+   "South Korea": 6.57,
+   "Switzerland": 4.95,
+   "Germany": 4.44,
+   "France": 4.35,
+   "India": 4.17,
+   "Other": 28.99
+  },
+  "sector": {
+   "Financials": 23.28,
+   "Information Technology": 20.68,
+   "Industrials": 15.08,
+   "Consumer Discretionary": 7.99,
+   "Materials": 7.59,
+   "Health Care": 6.69,
+   "Consumer Staples": 4.8,
+   "Energy": 4.7,
+   "Communication": 4.0,
+   "Utilities": 3.0,
+   "Real Estate": 2.2
+  },
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-02-27; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=vxus",
+  "benchmark": "FTSE Global All Cap ex US Index"
+ },
+ "vanguard ftse emerging markets etf": {
+  "country": {
+   "Taiwan": 33.29,
+   "China": 24.0,
+   "India": 15.31,
+   "Brazil": 4.24,
+   "South Africa": 2.98,
+   "Saudi Arabia": 2.86,
+   "Mexico": 1.85,
+   "Malaysia": 1.64,
+   "United Arab Emirates": 1.58,
+   "Thailand": 1.58,
+   "Other": 10.67
+  },
+  "sector": {
+   "Information Technology": 34.1,
+   "Financials": 19.7,
+   "Consumer Discretionary": 9.1,
+   "Materials": 7.5,
+   "Industrials": 7.1,
+   "Communication": 6.4,
+   "Health Care": 3.9,
+   "Energy": 3.9,
+   "Consumer Staples": 3.4,
+   "Utilities": 2.7,
+   "Real Estate": 2.1,
+   "Other": 0.1
+  },
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ ไม่ระบุวันที่",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=vwo"
+ },
+ "vanguard ftse all world high dividend yield etf": {
+  "country": {
+   "Japan": 12.02,
+   "United Kingdom": 10.39,
+   "Canada": 8.73,
+   "Switzerland": 7.7,
+   "Australia": 7.15,
+   "China": 5.92,
+   "Taiwan": 5.24,
+   "France": 5.16,
+   "Germany": 4.42,
+   "Spain": 4.38,
+   "Other": 28.89
+  },
+  "sector": {
+   "Financials": 44.16,
+   "Energy": 8.69,
+   "Materials": 6.79,
+   "Consumer Staples": 6.59,
+   "Health Care": 6.39,
+   "Industrials": 6.29,
+   "Consumer Discretionary": 6.19,
+   "Utilities": 5.19,
+   "Information Technology": 4.9,
+   "Communication": 3.7,
+   "Real Estate": 1.1
+  },
+  "asof": "ข้อมูลของ VYMI (ex-US) ใช้แทน ไม่ใช่ All-World; ประเทศ 2026-08-31 / กลุ่มธุรกิจ 2026-02-27",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=vymi"
+ },
+ "vaneck junior gold miners etf": {
+  "country": {
+   "Canada": 55.14,
+   "Australia": 13.11,
+   "United States": 12.45,
+   "United Kingdom": 6.92,
+   "South Africa": 2.7,
+   "China": 2.41,
+   "Mexico": 2.41,
+   "Peru": 1.34,
+   "Indonesia": 1.04,
+   "Turkey": 0.37,
+   "Other": 2.11
+  },
+  "sector": {
+   "Materials": 100.0
+  },
+  "asof": "ประเทศ 2026-11-28 / กลุ่มธุรกิจ 2026-05-01",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=gdxj"
+ },
+ "vaneck oil services etf": {
+  "country": {
+   "United States": 96.15,
+   "Brazil": 3.78,
+   "Other": 0.07
+  },
+  "sector": {
+   "Energy": 100.0
+  },
+  "asof": "ประเทศ 2026-11-28 / กลุ่มธุรกิจ 2026-05-01",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=oih"
+ },
+ "ishares msci global silver and metals miners etf": {
+  "country": {
+   "Canada": 56.33,
+   "United States": 22.17,
+   "Mexico": 17.56,
+   "China": 1.77,
+   "South Africa": 1.25,
+   "United Kingdom": 0.57,
+   "Australia": 0.21,
+   "Philippines": 0.13
+  },
+  "sector": {
+   "Materials": 100.0
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ 2025-12-30; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=slvp",
+  "benchmark": "MSCI ACWI Select Silver Miners IMI Index (Net)"
+ },
+ "global silver miners etf": {
+  "country": {
+   "Canada": 61.85,
+   "United States": 20.88,
+   "Mexico": 8.69,
+   "Peru": 3.73,
+   "South Korea": 2.34,
+   "United Kingdom": 1.39,
+   "Australia": 0.97,
+   "Sweden": 0.08,
+   "Other": 0.07
+  },
+  "sector": {
+   "Materials": 100.0
+  },
+  "asof": "ประเทศ ประมาณ 2026-09-30 / กลุ่มธุรกิจ 2026-03-01 (ข้อมูล Global X SIL)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=sil"
+ },
+ "first trust cloud computing etf": {
+  "country": {
+   "United States": 96.63,
+   "Canada": 2.27,
+   "Germany": 1.09
+  },
+  "sector": {
+   "Information Technology": 87.9,
+   "Communication": 6.6,
+   "Consumer Discretionary": 3.3,
+   "Industrials": 1.0,
+   "Health Care": 0.6,
+   "Financials": 0.5,
+   "Other": 0.1
+  },
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-02-02",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=skyy"
+ },
+ "first trust nasdaq cybersecurity etf": {
+  "country": {
+   "United States": 91.9,
+   "Israel": 1.88,
+   "France": 1.82,
+   "India": 1.73,
+   "Canada": 1.57,
+   "Japan": 0.92,
+   "Other": 0.18
+  },
+  "sector": {
+   "Information Technology": 92.4,
+   "Industrials": 5.4,
+   "Communication": 2.2
+  },
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-02-02; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=cibr",
+  "benchmark": "Nasdaq CTA Cybersecurity Index"
+ },
+ "invesco solar etf": {
+  "country": {
+   "United States": 49.99,
+   "Israel": 17.76,
+   "China": 11.77,
+   "Taiwan": 6.04,
+   "Spain": 5.28,
+   "Germany": 2.42,
+   "Norway": 1.79,
+   "Japan": 1.38,
+   "South Korea": 1.34,
+   "India": 1.29,
+   "Other": 0.94
+  },
+  "sector": {
+   "Information Technology": 42.16,
+   "Utilities": 31.07,
+   "Industrials": 21.98,
+   "Financials": 4.8
+  },
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2025-12-19",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=tan"
+ },
+ "ishares u medical devices etf": {
+  "country": {
+   "United States": 99.93,
+   "Other": 0.07
+  },
+  "sector": {
+   "Health Care": 100.0
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ 2026-07-31",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=ihi"
+ },
+ "ishares u aerospace defense etf": {
+  "country": {
+   "United States": 99.87,
+   "Other": 0.13
+  },
+  "sector": {
+   "Industrials": 99.9,
+   "Consumer Discretionary": 0.1
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ 2026-07-31; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=ita",
+  "benchmark": "Dow Jones U.S. Select Aerospace & Defense Index"
+ },
+ "ishares u financial services etf": {
+  "country": {
+   "United States": 99.68,
+   "Puerto Rico": 0.13,
+   "Other": 0.19
+  },
+  "sector": {
+   "Financials": 100.0
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ 2026-08-31",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=iyg"
+ },
+ "invesco db agriculture": {
+  "sector": {
+   "Commodity - Agriculture": 100.0
+  },
+  "asof": "ตามนโยบายกอง (สินค้าเกษตรล่วงหน้า)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=dba"
+ },
+ "first trust natural gas etf": {
+  "country": {
+   "United States": 91.77,
+   "Canada": 4.96,
+   "Australia": 3.02,
+   "Colombia": 0.12,
+   "Other": 0.13
+  },
+  "sector": {
+   "Energy": 97.4,
+   "Utilities": 2.6
+  },
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-05-01",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=fcg"
+ },
+ "invesco semiconductors etf": {
+  "country": {
+   "United States": 95.36,
+   "Israel": 2.44,
+   "Singapore": 2.13,
+   "Other": 0.07
+  },
+  "sector": {
+   "Information Technology": 100.0
+  },
+  "asof": "ประเทศ ไม่ระบุวันที่ / กลุ่มธุรกิจ 2026-08-28",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=psi"
+ },
+ "vaneck uranium and nuclear etf": {
+  "country": {
+   "United States": 46.95,
+   "Canada": 17.97,
+   "China": 9.0,
+   "Finland": 8.13,
+   "Australia": 6.13,
+   "Kazakhstan": 5.15,
+   "United Kingdom": 3.61,
+   "South Korea": 2.04,
+   "Other": 1.02
+  },
+  "sector": {
+   "Energy": 43.6,
+   "Utilities": 40.0,
+   "Industrials": 16.4
+  },
+  "asof": "ประเทศ 2026-11-28 / กลุ่มธุรกิจ 2026-05-01",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=nlr"
+ },
+ "vaneck vectors video gaming and esports etf": {
+  "country": {
+   "Japan": 32.09,
+   "United States": 24.55,
+   "China": 16.87,
+   "Taiwan": 7.48,
+   "South Korea": 5.6,
+   "Australia": 4.9,
+   "Poland": 4.57,
+   "Sweden": 2.26,
+   "France": 1.16,
+   "Other": 0.52
+  },
+  "sector": {
+   "Communication": 75.5,
+   "Consumer Discretionary": 16.4,
+   "Information Technology": 8.1
+  },
+  "asof": "ประเทศ 2026-11-28 / กลุ่มธุรกิจ 2026-02-01",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=espo"
+ },
+ "vaneck morningstar wide moat etf": {
+  "country": {
+   "United States": 98.88,
+   "Brazil": 1.09
+  },
+  "sector": {
+   "Information Technology": 23.7,
+   "Consumer Staples": 19.4,
+   "Industrials": 17.0,
+   "Consumer Discretionary": 14.5,
+   "Health Care": 14.3,
+   "Financials": 6.0,
+   "Communication": 5.0,
+   "Other": 0.1
+  },
+  "asof": "ประเทศ 2026-11-28 / กลุ่มธุรกิจ 2026-02-01; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=moat",
+  "benchmark": "Morningstar Wide Moat Focus Index"
+ },
+ "ishares global consumer staples etf": {
+  "country": {
+   "United States": 57.42,
+   "United Kingdom": 12.45,
+   "Japan": 6.31,
+   "Switzerland": 5.46,
+   "France": 4.82,
+   "Canada": 2.77,
+   "Netherlands": 2.09,
+   "Belgium": 2.06,
+   "Australia": 1.61,
+   "Mexico": 1.25,
+   "Other": 3.76
+  },
+  "sector": {
+   "Consumer Staples": 100.0
+  },
+  "asof": "ประเทศ ไม่ระบุวันที่ / กลุ่มธุรกิจ 2026-07-31; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=kxi",
+  "benchmark": "S&P Global 1200 Consumer Staples Sector Capped Index (USD) (Net)"
+ },
+ "ishares msci global min vol factor etf": {
+  "country": {
+   "United States": 58.49,
+   "Japan": 9.92,
+   "China": 6.53,
+   "India": 4.66,
+   "Taiwan": 3.6,
+   "Switzerland": 2.6,
+   "Canada": 1.61,
+   "Hong Kong": 1.19,
+   "Singapore": 1.16,
+   "France": 1.07,
+   "Other": 9.17
+  },
+  "sector": {
+   "Information Technology": 24.68,
+   "Financials": 13.79,
+   "Health Care": 13.49,
+   "Communication": 10.89,
+   "Consumer Staples": 10.19,
+   "Utilities": 7.49,
+   "Industrials": 6.99,
+   "Energy": 5.89,
+   "Consumer Discretionary": 5.0,
+   "Materials": 0.9,
+   "Real Estate": 0.7
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ 2025-12-30",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=acwv"
+ },
+ "ishares msci all country asia ex japan etf": {
+  "country": {
+   "Taiwan": 30.23,
+   "China": 21.82,
+   "South Korea": 20.47,
+   "India": 15.78,
+   "Hong Kong": 4.05,
+   "Singapore": 3.42,
+   "Malaysia": 1.14,
+   "Thailand": 1.08,
+   "United States": 0.64,
+   "Indonesia": 0.49,
+   "Other": 0.88
+  },
+  "sector": {
+   "Information Technology": 44.26,
+   "Financials": 19.68,
+   "Consumer Discretionary": 8.59,
+   "Industrials": 7.19,
+   "Communication": 5.79,
+   "Health Care": 3.3,
+   "Materials": 3.3,
+   "Energy": 2.4,
+   "Consumer Staples": 2.2,
+   "Utilities": 1.8,
+   "Real Estate": 1.5
+  },
+  "asof": "ประเทศ ~2026-11-30 / กลุ่มธุรกิจ ไม่ระบุวันที่",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=aaxj"
+ },
+ "ishares msci emerging markets ex china etf": {
+  "country": {
+   "Taiwan": 33.68,
+   "South Korea": 22.79,
+   "India": 17.6,
+   "Brazil": 5.02,
+   "South Africa": 3.2,
+   "Saudi Arabia": 3.13,
+   "Mexico": 2.21,
+   "United Arab Emirates": 1.98,
+   "Poland": 1.48,
+   "Thailand": 1.2,
+   "Other": 7.71
+  },
+  "sector": {
+   "Information Technology": 46.71,
+   "Financials": 21.36,
+   "Industrials": 6.49,
+   "Materials": 5.89,
+   "Consumer Discretionary": 4.19,
+   "Energy": 3.69,
+   "Communication": 3.49,
+   "Consumer Staples": 2.89,
+   "Health Care": 2.3,
+   "Utilities": 2.0,
+   "Real Estate": 1.0
+  },
+  "asof": "ประเทศ ~2026-11-30 / กลุ่มธุรกิจ ไม่ระบุวันที่",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=emxc"
+ },
+ "ishares msci korea etf": {
+  "country": {
+   "South Korea": 98.37,
+   "Other": 1.63
+  },
+  "sector": {
+   "Information Technology": 49.5,
+   "Industrials": 18.3,
+   "Financials": 12.6,
+   "Consumer Discretionary": 6.1,
+   "Health Care": 3.9,
+   "Communication": 3.6,
+   "Consumer Staples": 2.8,
+   "Materials": 1.6,
+   "Energy": 1.2,
+   "Utilities": 0.4
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ ไม่ระบุวันที่ (ใช้ข้อมูล EWY)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=ewy"
+ },
+ "invesco db oil": {
+  "sector": {
+   "Commodity - Oil": 100.0
+  },
+  "asof": "ตามนโยบายกอง (น้ำมันล่วงหน้า)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=dbo"
+ },
+ "kraneshares msci china clean technology index etf": {
+  "country": {
+   "China": 92.54,
+   "Hong Kong": 7.06,
+   "Other": 0.4
+  },
+  "sector": {
+   "Utilities": 51.7,
+   "Industrials": 22.8,
+   "Consumer Discretionary": 15.1,
+   "Information Technology": 10.4
+  },
+  "asof": "ประเทศ ~2026-11-30 / กลุ่มธุรกิจ ไม่ระบุวันที่",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=kgrn"
+ },
+ "defiance quantum etf": {
+  "country": {
+   "United States": 63.64,
+   "Japan": 8.68,
+   "Taiwan": 7.42,
+   "Netherlands": 4.57,
+   "Singapore": 2.59,
+   "United Kingdom": 2.12,
+   "Canada": 1.97,
+   "China": 1.93,
+   "Italy": 1.3,
+   "Israel": 1.13,
+   "Other": 4.65
+  },
+  "sector": {
+   "Information Technology": 81.5,
+   "Industrials": 9.2,
+   "Communication": 5.5,
+   "Consumer Discretionary": 2.4,
+   "Health Care": 1.4
+  },
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-06-29",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=qtum"
+ },
+ "range nuclear renaissance index etf": {
+  "country": {
+   "United States": 57.29,
+   "Canada": 10.64,
+   "Japan": 8.89,
+   "South Korea": 7.67,
+   "United Kingdom": 4.68,
+   "Spain": 3.32,
+   "Finland": 2.99,
+   "Czechia": 2.22,
+   "China": 0.94,
+   "Australia": 0.24,
+   "Other": 1.12
+  },
+  "sector": {
+   "Industrials": 46.35,
+   "Utilities": 36.76,
+   "Energy": 11.99,
+   "Materials": 3.9,
+   "Information Technology": 1.0
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ 2026-03-30",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=nukz"
+ },
+ "vaneck digital transformation etf": {
+  "country": {
+   "United States": 90.13,
+   "Japan": 3.99,
+   "Australia": 3.42,
+   "Hong Kong": 2.44
+  },
+  "sector": {
+   "Information Technology": 51.7,
+   "Financials": 48.3
+  },
+  "asof": "ประเทศ 2026-11-28 / กลุ่มธุรกิจ 2026-02-01",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=dapp"
+ },
+ "invesco wilderhill clean energy etf": {
+  "country": {
+   "United States": 80.91,
+   "China": 5.1,
+   "United Kingdom": 4.51,
+   "Canada": 4.18,
+   "Australia": 2.97,
+   "Chile": 1.28,
+   "Switzerland": 1.05
+  },
+  "sector": {
+   "Industrials": 41.1,
+   "Information Technology": 22.0,
+   "Materials": 13.0,
+   "Consumer Discretionary": 12.8,
+   "Utilities": 5.2,
+   "Energy": 4.3,
+   "Consumer Staples": 1.5,
+   "Other": 0.1
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ 2026-08-28; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=pbw",
+  "benchmark": "WilderHill Clean Energy Index"
+ },
+ "invesco international buyback achievers etf": {
+  "country": {
+   "Japan": 31.08,
+   "United Kingdom": 22.49,
+   "China": 7.6,
+   "Switzerland": 7.47,
+   "France": 4.72,
+   "Canada": 4.45,
+   "Netherlands": 4.3,
+   "United States": 3.31,
+   "Ireland": 3.08,
+   "Denmark": 2.87,
+   "Other": 8.63
+  },
+  "sector": {
+   "Financials": 25.35,
+   "Industrials": 17.27,
+   "Consumer Discretionary": 13.57,
+   "Energy": 10.38,
+   "Materials": 8.58,
+   "Information Technology": 7.19,
+   "Health Care": 5.99,
+   "Consumer Staples": 5.79,
+   "Communication": 3.19,
+   "Utilities": 2.4,
+   "Real Estate": 0.3
+  },
+  "asof": "ประเทศ ~2026-11-30 / กลุ่มธุรกิจ ไม่ระบุวันที่; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=ipkw",
+  "benchmark": "NASDAQ International BuyBack Achievers Index"
+ },
+ "invesco ai and next gen software etf": {
+  "country": {
+   "United States": 83.79,
+   "Taiwan": 5.59,
+   "Japan": 4.07,
+   "South Korea": 3.99,
+   "China": 0.85,
+   "Switzerland": 0.6,
+   "Sweden": 0.39,
+   "France": 0.36,
+   "United Kingdom": 0.27,
+   "Australia": 0.1
+  },
+  "sector": {
+   "Information Technology": 70.5,
+   "Communication": 20.0,
+   "Real Estate": 3.2,
+   "Health Care": 3.1,
+   "Industrials": 2.7,
+   "Consumer Discretionary": 0.5
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ 2026-08-28; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=igpt",
+  "benchmark": "STOXX World AC NexGen Software Development Index"
+ },
+ "principal u mega cap etf": {
+  "country": {
+   "United States": 99.85,
+   "Other": 0.15
+  },
+  "sector": {
+   "Information Technology": 32.27,
+   "Financials": 20.78,
+   "Communication": 12.29,
+   "Health Care": 8.99,
+   "Consumer Staples": 7.99,
+   "Consumer Discretionary": 7.69,
+   "Industrials": 5.39,
+   "Energy": 4.6
+  },
+  "asof": "ประเทศ 2026-08-29 / กลุ่มธุรกิจ 2025-11-01",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=usmc"
+ },
+ "invesco sp 500 equal weight etf": {
+  "country": {
+   "United States": 98.44,
+   "Switzerland": 0.41,
+   "China": 0.21,
+   "Ireland": 0.21,
+   "United Kingdom": 0.2,
+   "Mexico": 0.2,
+   "Other": 0.33
+  },
+  "sector": {
+   "Industrials": 16.1,
+   "Information Technology": 15.9,
+   "Financials": 14.7,
+   "Health Care": 12.7,
+   "Consumer Discretionary": 9.4,
+   "Consumer Staples": 6.6,
+   "Utilities": 5.9,
+   "Real Estate": 5.8,
+   "Materials": 5.1,
+   "Energy": 4.0,
+   "Communication": 3.8
+  },
+  "benchmark": "S&P 500 Equal Weight Index",
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-08-28",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=rsp"
+ },
+ "invesco sp midcap quality etf": {
+  "country": {
+   "United States": 95.62,
+   "United Kingdom": 2.33,
+   "Sweden": 1.05,
+   "India": 0.84,
+   "Other": 0.16
+  },
+  "sector": {
+   "Industrials": 31.57,
+   "Financials": 17.08,
+   "Health Care": 14.79,
+   "Information Technology": 14.19,
+   "Consumer Discretionary": 9.09,
+   "Energy": 7.39,
+   "Materials": 2.2,
+   "Consumer Staples": 2.1,
+   "Communication": 1.6
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ 2026-08-28; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=xmhq",
+  "benchmark": "S&P MidCap 400 Quality Index"
+ },
+ "jpmorgan etfs nasdaq equity premium income active etf": {
+  "country": {
+   "United States": 79.83,
+   "Netherlands": 0.81,
+   "Canada": 0.53,
+   "Brazil": 0.35,
+   "China": 0.07,
+   "Other": 18.41
+  },
+  "sector": {
+   "Information Technology": 54.3,
+   "Communication": 14.6,
+   "Consumer Discretionary": 12.6,
+   "Consumer Staples": 6.9,
+   "Health Care": 5.3,
+   "Industrials": 2.8,
+   "Utilities": 1.1,
+   "Materials": 1.0,
+   "Financials": 0.8,
+   "Energy": 0.4,
+   "Real Estate": 0.2
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ 2026-11-01 (ประเทศรวมไม่ถึง 100 เพราะมีตราสารอนุพันธ์/ELN)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=jepq"
+ },
+ "nasdaq equity premium income active etf": {
+  "country": {
+   "United States": 79.83,
+   "Netherlands": 0.81,
+   "Canada": 0.53,
+   "Brazil": 0.35,
+   "China": 0.07,
+   "Other": 18.41
+  },
+  "sector": {
+   "Information Technology": 54.3,
+   "Communication": 14.6,
+   "Consumer Discretionary": 12.6,
+   "Consumer Staples": 6.9,
+   "Health Care": 5.3,
+   "Industrials": 2.8,
+   "Utilities": 1.1,
+   "Materials": 1.0,
+   "Financials": 0.8,
+   "Energy": 0.4,
+   "Real Estate": 0.2
+  },
+  "asof": "ประเทศ 2026-11-30 / กลุ่มธุรกิจ 2026-11-01 (ประเทศรวมไม่ถึง 100 เพราะมีตราสารอนุพันธ์/ELN); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=jepq",
+  "benchmark": "Nasdaq-100 Index"
+ },
+ "franklin ftse south korea etf": {
+  "country": {
+   "South Korea": 99.15,
+   "Other": 0.85
+  },
+  "sector": {
+   "Information Technology": 48.25,
+   "Industrials": 21.28,
+   "Financials": 11.89,
+   "Consumer Discretionary": 6.59,
+   "Health Care": 3.3,
+   "Communication": 2.7,
+   "Materials": 2.5,
+   "Consumer Staples": 2.0,
+   "Energy": 1.1,
+   "Utilities": 0.4
+  },
+  "asof": "ประเทศ 2026-09-30 / กลุ่มธุรกิจ 2026-08-01",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=flkr"
+ },
+ "franklin ftse brazil etf": {
+  "country": {
+   "Brazil": 97.93,
+   "Other": 2.07
+  },
+  "sector": {
+   "Financials": 30.0,
+   "Energy": 17.9,
+   "Utilities": 14.5,
+   "Materials": 12.9,
+   "Industrials": 9.9,
+   "Consumer Staples": 5.5,
+   "Consumer Discretionary": 3.9,
+   "Health Care": 1.8,
+   "Communication": 1.8,
+   "Real Estate": 0.9,
+   "Information Technology": 0.9
+  },
+  "asof": "ประเทศ ~2026-11-30 / กลุ่มธุรกิจ ไม่ระบุวันที่",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=flbr"
+ },
+ "jpmorgan global healthcare": {
+  "country": {
+   "North America (ภูมิภาค)": 73.7,
+   "Europe & Middle East ex UK (ภูมิภาค)": 18.0,
+   "United Kingdom": 5.2,
+   "Japan": 2.0,
+   "Emerging Markets (ภูมิภาค)": 0.3,
+   "Cash": 0.8
+  },
+  "sector": {
+   "Pharmaceuticals": 41.6,
+   "Biotechnology": 21.2,
+   "Health Care Providers & Services": 14.1,
+   "Health Care Equipment & Supplies": 11.3,
+   "Life Sciences Tools & Services": 11.0,
+   "Cash": 0.8
+  },
+  "asof": "2026-11-30 (ประเทศเป็นระดับภูมิภาค ไม่ใช่รายประเทศ); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://am.jpmorgan.com/gb/en/asset-management/adv/products/jpm-global-healthcare-a-dist-eur-lu0897034418",
+  "benchmark": "MSCI World Healthcare Index (Total Return Net)"
+ },
+ "pmorgan global healthcare": {
+  "country": {
+   "North America (ภูมิภาค)": 73.7,
+   "Europe & Middle East ex UK (ภูมิภาค)": 18.0,
+   "United Kingdom": 5.2,
+   "Japan": 2.0,
+   "Emerging Markets (ภูมิภาค)": 0.3,
+   "Cash": 0.8
+  },
+  "sector": {
+   "Pharmaceuticals": 41.6,
+   "Biotechnology": 21.2,
+   "Health Care Providers & Services": 14.1,
+   "Health Care Equipment & Supplies": 11.3,
+   "Life Sciences Tools & Services": 11.0,
+   "Cash": 0.8
+  },
+  "asof": "2026-11-30 (ประเทศเป็นระดับภูมิภาค ไม่ใช่รายประเทศ)",
+  "source": "https://am.jpmorgan.com/gb/en/asset-management/adv/products/jpm-global-healthcare-a-dist-eur-lu0897034418"
+ },
+ "jpmorgan us technology": {
+  "country": {
+   "United States": 100.0
+  },
+  "sector": {
+   "Technology": 74.5,
+   "Consumer Discretionary": 8.5,
+   "Health Care": 5.6,
+   "Industrials": 3.8,
+   "Telecommunications": 3.3,
+   "Financials": 2.5,
+   "Cash": 1.7,
+   "Other": 0.1
+  },
+  "asof": "กลุ่มธุรกิจ 2026-10-31 / ประเทศ ตามนโยบายกอง (บริษัทสหรัฐฯ); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://am.jpmorgan.com/gb/en/asset-management/adv/products/jpm-us-technology-c-acc-eur-lu1303370156",
+  "benchmark": "Russell 1000 Equal Weight Technology Index (Total Return Net of 30% withholding tax)"
+ },
+ "jpmorgan asia growth": {
+  "country": {
+   "Taiwan": 27.1,
+   "China": 22.9,
+   "South Korea": 22.2,
+   "India": 13.4,
+   "Hong Kong": 6.1,
+   "Singapore": 4.5,
+   "Cash": 3.8
+  },
+  "sector": {
+   "Information Technology": 42.56,
+   "Financials": 28.17,
+   "Communication": 8.19,
+   "Consumer Discretionary": 6.99,
+   "Industrials": 5.59,
+   "Materials": 3.1,
+   "Health Care": 1.6,
+   "Cash": 3.8
+  },
+  "asof": "2026-10-31; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://am.jpmorgan.com/gb/en/asset-management/adv/products/jpm-asia-growth-a-acc-usd-lu0169518387",
+  "benchmark": "MSCI All Country Asia ex Japan Index (Total Return Net)"
+ },
+ "jpmorgan japan equity": {
+  "country": {
+   "Japan": 100.0
+  },
+  "sector": {
+   "Electric Appliances": 19.2,
+   "Banks": 14.4,
+   "Services": 11.3,
+   "Retail Trade": 9.8,
+   "Precision Instruments": 5.8,
+   "Machinery": 4.6,
+   "Wholesale Trade": 4.4,
+   "Other Products": 4.3,
+   "Insurance": 4.1,
+   "Non-Ferrous Metals": 3.3,
+   "Construction": 2.7,
+   "Chemicals": 2.5,
+   "Information & Communication": 2.3,
+   "Glass & Ceramics": 1.5,
+   "Other Financing Business": 1.4,
+   "Iron & Steel": 1.4,
+   "Metal Products": 1.0,
+   "Real Estate": 0.9,
+   "Transportation Equipment": 0.7,
+   "Cash": 4.1,
+   "Other": 0.3
+  },
+  "asof": "กลุ่มธุรกิจ 2026-10-31 (จัดกลุ่มแบบตลาดญี่ปุ่น) / ประเทศ ตามนโยบายกอง; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://am.jpmorgan.com/gb/en/asset-management/adv/products/jpm-japan-equity-a-dist-gbp-lu0119094695",
+  "benchmark": "TOPIX (Total Return Net)"
+ },
+ "jpmorgan korea equity": {
+  "country": {
+   "South Korea": 100.0
+  },
+  "sector": {
+   "Electrical Equipment & Electronics": 38.4,
+   "Other Financial Companies": 23.2,
+   "Chemicals": 7.9,
+   "Distribution": 5.8,
+   "Transportation Equipment & Components": 5.1,
+   "Machinery & Equipment": 3.7,
+   "Insurance": 3.4,
+   "Pharmaceuticals": 2.9,
+   "Construction": 2.3,
+   "Manufacturing": 1.9,
+   "IT Services": 1.4,
+   "Medical & Precision Instruments": 0.8,
+   "Transportation & Warehousing": 0.6,
+   "Electricity & Gas": 0.5,
+   "General Services": 0.4,
+   "Securities": 0.4,
+   "Banks": 0.4,
+   "Entertainment & Culture": 0.1,
+   "Cash": 0.7,
+   "Other": 0.1
+  },
+  "asof": "กลุ่มธุรกิจ 2026-10-31 (จัดกลุ่มแบบตลาดเกาหลี) / ประเทศ ตามนโยบายกอง",
+  "source": "https://am.jpmorgan.com/gb/en/asset-management/adv/products/jpm-korea-equity-c-dist-usd-lu0848451752"
+ },
+ "fidelity global technology": {
+  "country": {
+   "United States": 53.5,
+   "Taiwan": 10.9,
+   "Netherlands": 7.8,
+   "China": 5.4,
+   "Japan": 5.1,
+   "Sweden": 3.1,
+   "South Korea": 2.7,
+   "Hong Kong": 2.5,
+   "France": 2.4,
+   "United Kingdom": 1.8,
+   "Others": 3.5,
+   "Other": 1.3
+  },
+  "sector": {
+   "Information Technology": 66.4,
+   "Communication": 12.7,
+   "Consumer Discretionary": 8.5,
+   "Industrials": 3.8,
+   "Financials": 3.6,
+   "Real Estate": 1.9,
+   "Materials": 1.0,
+   "Energy": 0.7,
+   "Other": 1.4
+  },
+  "benchmark": "MSCI ACWI Information Technology Index (Net)",
+  "asof": "2026-05-31; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://marketdata.ebnbanco.com/v3/products/document/743d8518-b360-44c5-a295-17e13bc31a59"
+ },
+ "baillie gifford positive change": {
+  "country": {
+   "United States": 54.5,
+   "Taiwan": 8.3,
+   "Brazil": 4.9,
+   "United Kingdom": 4.7,
+   "Sweden": 4.6,
+   "Netherlands": 4.3,
+   "Switzerland": 3.6,
+   "France": 2.6,
+   "India": 2.5,
+   "Kazakhstan": 2.4,
+   "Other": 7.6
+  },
+  "sector": {
+   "Information Technology": 29.5,
+   "Health Care": 22.7,
+   "Industrials": 16.9,
+   "Financials": 13.2,
+   "Consumer Discretionary": 9.3,
+   "Materials": 4.0,
+   "Communication": 3.2,
+   "Cash": 1.1,
+   "Other": 0.1
+  },
+  "benchmark": "MSCI ACWI Index",
+  "asof": "2026-10-31",
+  "source": "https://www.bailliegifford.com/en/uk/intermediaries/funds/worldwide-positive-change-fund/"
+ },
+ "pimco gis income": {
+  "sector": {
+   "Agency MBS": 35.83,
+   "Investment Grade Credit": 14.67,
+   "Government Related": 14.47,
+   "Emerging Markets": 7.19,
+   "Cash": 7.09,
+   "High Yield Credit": 5.09,
+   "CMBS": 4.19,
+   "ABS": 3.79,
+   "Non-Agency MBS": 3.39,
+   "Non US RMBS": 3.39,
+   "Bank Loan": 0.8,
+   "Other": 0.1
+  },
+  "benchmark": "Bloomberg U.S. Aggregate Index",
+  "asof": "2026-05-31 (ประเภทสินทรัพย์ตราสารหนี้ ไม่ใช่ประเทศ)",
+  "source": "https://www.tiscoasset.com/wp-content/uploads/PIMCO_GIS_Income_Fund.pdf?ver=2"
+ },
+ "jpmorgan us growth": {
+  "country": {
+   "United States": 100.0
+  },
+  "sector": {
+   "Technology": 61.1,
+   "Health Care": 12.4,
+   "Industrials": 11.8,
+   "Consumer Discretionary": 4.3,
+   "Financials": 3.5,
+   "Consumer Staples": 3.2,
+   "Energy": 1.7,
+   "Telecommunications": 1.1,
+   "Basic Materials": 0.3,
+   "Cash": 0.4,
+   "Other": 0.2
+  },
+  "asof": "กลุ่มธุรกิจ 2026-10-31 / ประเทศ ตามนโยบายกอง (หุ้นสหรัฐฯ); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://am.jpmorgan.com/gb/en/asset-management/adv/products/jpm-us-growth-a-acc-usd-lu0210536198",
+  "benchmark": "Russell 1000 Growth Index (Total Return Net of 30% withholding tax)"
+ },
+ "jpmorgan investment global income": {
+  "country": {
+   "United States": 62.94,
+   "Europe ex-UK (ภูมิภาค)": 12.39,
+   "Emerging Markets (ภูมิภาค)": 9.49,
+   "United Kingdom": 3.4,
+   "Canada": 3.0,
+   "Japan": 1.9,
+   "Asia ex-Japan (ภูมิภาค)": 1.2,
+   "Cash": 5.69
+  },
+  "sector": {
+   "Global Equity": 29.0,
+   "High Yield": 27.8,
+   "US Equity Covered Call": 9.4,
+   "European Equity": 6.8,
+   "Preferred Equity": 4.9,
+   "Emerging Markets Debt": 4.4,
+   "Emerging Markets Equity": 4.3,
+   "Non-Agency Securitized": 4.2,
+   "European High Yield": 2.2,
+   "Global Investment Grade Credit": 1.0,
+   "Short Duration Fixed Income": 0.2,
+   "Cash": 5.7,
+   "Other": 0.1
+  },
+  "asof": "2026-10-31 (กลุ่ม=ประเภทสินทรัพย์ ไม่ใช่กลุ่มธุรกิจ; ประเทศบางส่วนเป็นภูมิภาค)",
+  "source": "https://am.jpmorgan.com/gb/en/asset-management/adv/products/jpm-investment-funds-global-income-fund-a-div-usd-lu0740858229"
+ },
+ "polar capital global technology": {
+  "country": {
+   "US & Canada (ภูมิภาค)": 63.9,
+   "Asia Pacific ex-Japan (ภูมิภาค)": 20.5,
+   "Japan": 6.5,
+   "Europe (ภูมิภาค)": 4.5,
+   "Middle East & Africa (ภูมิภาค)": 1.0,
+   "Cash": 3.6
+  },
+  "sector": {
+   "Semiconductors": 36.2,
+   "Tech Hardware, Storage & Peripherals": 10.78,
+   "Electronic Components": 9.0,
+   "Systems Software": 5.54,
+   "Semiconductor Equipment & Materials": 5.44,
+   "Interactive Media & Services": 5.04,
+   "Electronic Manufacturing Services": 4.65,
+   "Internet Services & Infrastructure": 3.46,
+   "Communications Equipment": 2.97,
+   "Heavy Electrical Equipment": 2.57,
+   "Electrical Components & Equipment": 2.47,
+   "Broadline Retail": 2.18,
+   "Wireless Telecom Services": 1.78,
+   "Other": 4.35,
+   "Cash": 3.56
+  },
+  "benchmark": "Dow Jones Global Technology",
+  "asof": "2026-05-29 (ภูมิภาคไม่ใช่รายประเทศ; กลุ่ม=อุตสาหกรรมย่อย)",
+  "source": "https://www.eastspring.co.th/THDocs/FS/ES-GTECH_master_en_03.pdf"
+ },
+ "capital group new perspective": {
+  "country": {
+   "United States": 53.03,
+   "France": 6.97,
+   "United Kingdom": 5.41,
+   "Taiwan": 3.92,
+   "Japan": 3.74,
+   "Canada": 3.5,
+   "Switzerland": 2.98,
+   "Germany": 2.76,
+   "Netherlands": 2.5,
+   "Denmark": 1.61,
+   "China": 1.45,
+   "Spain": 1.28,
+   "Italy": 1.22,
+   "South Korea": 1.08,
+   "Hong Kong": 0.87,
+   "Brazil": 0.78,
+   "Singapore": 0.59,
+   "India": 0.54,
+   "Ireland": 0.49,
+   "Mexico": 0.48,
+   "Australia": 0.39,
+   "South Africa": 0.29,
+   "Sweden": 0.26,
+   "Belgium": 0.14,
+   "Macao": 0.06,
+   "Others": 3.66
+  },
+  "sector": {
+   "Information Technology": 20.6,
+   "Health Care": 15.3,
+   "Consumer Discretionary": 14.3,
+   "Financials": 13.1,
+   "Industrials": 12.1,
+   "Communication": 10.1,
+   "Consumer Staples": 4.5,
+   "Materials": 3.6,
+   "Energy": 2.3,
+   "Utilities": 0.7,
+   "Real Estate": 0.4,
+   "Cash": 2.9,
+   "Other": 0.1
+  },
+  "benchmark": "MSCI ACWI",
+  "asof": "ประเทศ: ไม่ระบุวันที่ (finanzen.net) / กลุ่มธุรกิจ: 2025-02-28 (ข้อมูลเก่า)",
+  "source": "https://www.finanzen.net/fonds/laender/capital-group-new-perspective-fund-lux-lh-lu2932952042"
+ },
+ "jpmorgan pacific technology": {
+  "country": {
+   "Japan": 30.07,
+   "China": 21.18,
+   "Taiwan": 17.48,
+   "South Korea": 11.29,
+   "India": 8.29,
+   "Singapore": 4.2,
+   "Thailand": 1.8,
+   "Cash": 5.69
+  },
+  "sector": {
+   "Information Technology": 61.3,
+   "Communication": 17.4,
+   "Industrials": 9.8,
+   "Consumer Discretionary": 5.8,
+   "Cash": 5.7
+  },
+  "benchmark": "MSCI AC Asia Pacific Tech 100 Equal Weighted Index",
+  "asof": "2026-10-31",
+  "source": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/literature/fact-sheet/jpmorgan_pacific_tech_e.pdf"
+ },
+ "baillie gifford worldwide long term global growth": {
+  "country": {
+   "United States": 48.2,
+   "China": 11.6,
+   "Netherlands": 9.6,
+   "Taiwan": 7.2,
+   "Brazil": 5.6,
+   "Sweden": 3.9,
+   "India": 3.6,
+   "Canada": 3.2,
+   "Singapore": 2.1,
+   "France": 1.7,
+   "Others": 1.4,
+   "Cash": 1.9
+  },
+  "sector": {
+   "Information Technology": 38.3,
+   "Consumer Discretionary": 21.0,
+   "Communication": 12.7,
+   "Health Care": 8.8,
+   "Industrials": 8.5,
+   "Financials": 5.0,
+   "Consumer Staples": 3.7,
+   "Cash": 1.9,
+   "Other": 0.1
+  },
+  "benchmark": "MSCI ACWI",
+  "asof": "2026-10-31",
+  "source": "https://www.bailliegifford.com/en/uk/intermediaries/funds/worldwide-long-term-global-growth-fund/"
+ },
+ "bgf world technology": {
+  "sector": {
+   "Semiconductors & Semiconductor Equipment": 39.63,
+   "Tech Hardware & Equipment": 23.44,
+   "Software & Services": 23.29,
+   "Telecommunications": 2.9,
+   "Consumer Discretionary": 2.62,
+   "Media & Entertainment": 1.87,
+   "Financial Services": 1.12,
+   "Autos & Components": 1.11,
+   "Materials": 0.7,
+   "Cash/Derivatives": 3.07,
+   "Other": 0.25
+  },
+  "benchmark": "MSCI ACWI Information Technology 10/40",
+  "asof": "กลุ่มธุรกิจ 2026-10-30 (ไม่มีข้อมูลประเทศ)",
+  "source": "https://www.blackrock.com/uk/individual/products/319633/blackrock-world-technology-fund"
+ },
+ "franklin gold and precious metals": {
+  "country": {
+   "Canada": 54.51,
+   "Australia": 27.43,
+   "United States": 7.88,
+   "South Africa": 2.09,
+   "Burkina Faso": 2.02,
+   "Brazil": 0.79,
+   "Turkiye": 0.74,
+   "United Kingdom": 0.46,
+   "Others": 0.69,
+   "Cash": 3.38
+  },
+  "sector": {
+   "Long Life Gold Mines": 53.26,
+   "Gold Exploration & Development": 22.86,
+   "Diversified Metals & Mining": 8.83,
+   "Silver": 4.16,
+   "Precious Metals & Minerals": 3.53,
+   "Medium Life Gold Mines": 1.89,
+   "Copper": 1.07,
+   "Oil & Gas E&P": 1.0,
+   "Research & Consulting": 0.02,
+   "Cash": 3.38
+  },
+  "benchmark": "FTSE Gold Mines Index",
+  "asof": "2026-10-31; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.franklintempleton.lu/download/en-lu/factsheet/c71b543e-ad2b-478b-95f3-b55ace7b907f/Factsheet-FranklinGoldandPreciousMetalsFund-W(Mdis)GBP-H1-14447-BA3-FF-LU-en-GB.PDF"
+ },
+ "chinaamc csi 300 index etf": {
+  "country": {
+   "China": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง)"
+ },
+ "hang seng china enterprises index etf": {
+  "country": {
+   "China": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง)"
+ },
+ "ubs is china opportunity": {
+  "country": {
+   "China": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "benchmark": "MSCI China A Onshore Index (net dividends reinvested)"
+ },
+ "ubs equity china opportunity": {
+  "country": {
+   "China": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "benchmark": "MSCI China 10/40 Index (net dividends reinvested)"
+ },
+ "goldman sachs china equity portfolio": {
+  "country": {
+   "China": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "benchmark": "MSCI China A Onshore Index (Total Return Net) (USD)"
+ },
+ "allianz china": {
+  "country": {
+   "China": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "benchmark": "MSCI China A Onshore Total Return Net"
+ },
+ "bgf china": {
+  "country": {
+   "China": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "benchmark": "MSCI EM China 10/40 Net TR Index (USD)"
+ },
+ "schroder isf china": {
+  "country": {
+   "China": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "benchmark": "MSCI China A Onshore NR"
+ },
+ "ubs equity all china a1": {
+  "country": {
+   "China": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง)"
+ },
+ "fullgoal china small mid cap growth": {
+  "country": {
+   "China": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง)"
+ },
+ "ishares core nikkei 225 etf": {
+  "country": {
+   "Japan": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง)"
+ },
+ "next nikkei 225 exchange traded": {
+  "country": {
+   "Japan": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง)"
+ },
+ "fidelity japan value": {
+  "country": {
+   "Japan": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "benchmark": "TOPIX Total Return Index"
+ },
+ "lazard japanese strategic equity": {
+  "country": {
+   "Japan": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "benchmark": "TOPIX Net Total Return"
+ },
+ "goldman sachs india equity portfolio": {
+  "country": {
+   "India": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "benchmark": "MSCI India Investable Market Index (Total Return Net)"
+ },
+ "nippon india equity": {
+  "country": {
+   "India": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง)"
+ },
+ "kotak india midcap": {
+  "country": {
+   "India": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "benchmark": "NIFTY Midcap 100"
+ },
+ "vietnam long term growth": {
+  "country": {
+   "Vietnam": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง)"
+ },
+ "เปิดเค เวียดนาม หุ้นทุน": {
+  "country": {
+   "Vietnam": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง)"
+ },
+ "ishares ftse a50 china index etf": {
+  "country": {
+   "China": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง)"
+ },
+ "csop ftse china a50 etf": {
+  "country": {
+   "China": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง)"
+ },
+ "schroder isf all china equity": {
+  "country": {
+   "China": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง)"
+ },
+ "united china innovation": {
+  "country": {
+   "China": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง)"
+ },
+ "next topix exchange traded": {
+  "country": {
+   "Japan": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง)"
+ },
+ "united japan small and mid cap": {
+  "country": {
+   "Japan": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง)"
+ },
+ "invesco india equity": {
+  "country": {
+   "India": 100.0
+  },
+  "asof": "ตามนโยบายการลงทุนของกอง (ไม่ใช่สัดส่วนพอร์ตจริง); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "benchmark": "MSCI India 10/40 Index (Net Total Return)"
+ },
+ "ishares bitcoin trust": {
+  "sector": {
+   "Bitcoin (crypto asset)": 100.0
+  },
+  "asof": "ตามนโยบายกอง (ถือ Bitcoin โดยตรง); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
+  "benchmark": "CME CF Bitcoin Reference Rate – New York Variant"
+ },
+ "pictet short term money market": {
+  "sector": {
+   "Money Market": 100.0
+  },
+  "asof": "ตามนโยบายกอง (ตลาดเงิน); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "benchmark": "FTSE USD 1-Month Eurodeposit"
+ },
+ "jpmorgan etfs global equity premium income active etf": {
+  "country": {
+   "United States": 76.04,
+   "Japan": 5.31,
+   "France": 3.39,
+   "United Kingdom": 3.03,
+   "Netherlands": 1.8,
+   "Germany": 1.77,
+   "Taiwan": 1.34,
+   "Hong Kong": 1.17,
+   "Switzerland": 0.9,
+   "Denmark": 0.81,
+   "Other": 4.44
+  },
+  "sector": {
+   "Information Technology": 31.9,
+   "Financials": 18.2,
+   "Consumer Discretionary": 15.1,
+   "Health Care": 8.0,
+   "Industrials": 7.9,
+   "Communication": 7.9,
+   "Energy": 3.2,
+   "Materials": 2.9,
+   "Utilities": 2.8,
+   "Real Estate": 1.2,
+   "Consumer Staples": 0.9
+  },
+  "asof": "ประเทศ 2026-11-30 (10 อันดับแรก) / กลุ่มธุรกิจ 2026-05-01 (เก่ากว่า); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=JGLO",
+  "benchmark": "MSCI World Index (Total Return Net)"
+ },
+ "janus henderson global life sciences": {
+  "country": {
+   "United States": 82.49,
+   "Switzerland": 5.09,
+   "United Kingdom": 3.67,
+   "France": 2.16,
+   "Denmark": 1.56,
+   "Israel": 1.14,
+   "Japan": 0.28,
+   "Other": 3.61
+  },
+  "sector": {
+   "Health Care": 99.34,
+   "Other": 0.66
+  },
+  "benchmark": "MSCI World Health Care",
+  "asof": "2026-07-31 (ข้อมูลจากไฟล์ของเพื่อน ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://cdn.janushenderson.com/webdocs/89_IE0002141913_MAR191_M_31072026_PA%28EN-GB%29.pdf"
+ },
+ "wellington global health care equity": {
+  "sector": {
+   "Health Care": 100.0
+  },
+  "benchmark": "MSCI World Health Care",
+  "asof": "2026-07-31 (กลุ่มธุรกิจตามนโยบายกอง; ไม่ใส่ประเทศ เพราะ factsheet จับคู่ภูมิภาคกับตัวเลขไม่ได้ชัด)",
+  "source": "https://www.tiscoasset.com/wp-content/uploads/Wellington_Global_Health_Care.pdf?ver=2"
+ },
+ "wellington asia technology": {
+  "country": {
+   "Japan": 29.67,
+   "Taiwan": 28.57,
+   "South Korea": 19.38,
+   "China": 16.98,
+   "India": 2.3,
+   "Australia": 1.8,
+   "Singapore": 0.5,
+   "Other": 0.8
+  },
+  "sector": {
+   "Semiconductors & Semiconductor Equipment": 36.96,
+   "Technology Hardware & Equipment": 28.97,
+   "Media & Entertainment": 9.89,
+   "Consumer Discretionary Distribution & Retail": 7.59,
+   "Software & Services": 4.7,
+   "Capital Goods": 4.2,
+   "Commercial & Professional Services": 3.5,
+   "Financial Services": 0.1,
+   "Other": 4.1
+  },
+  "asof": "2026-10-31 (จับคู่ชื่อกับตัวเลขตามลำดับในเอกสาร ลำดับประเทศตรงกับไฟล์เพื่อนเดือน ก.ค.); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.krungsriasset.com/DataWeb/AYFWeb/en/pdf/MTF_KF-ATECH-USD.pdf",
+  "benchmark": "MSCI All Country Asia Pacific Technology Custom Sector Index"
+ },
+ "invesco invesco asian equity": {
+  "country": {
+   "Taiwan": 25.4,
+   "China": 22.5,
+   "South Korea": 16.7,
+   "India": 7.8,
+   "Hong Kong": 6.3,
+   "Other": 21.3
+  },
+  "sector": {
+   "Information Technology": 32.7,
+   "Financials": 21.6,
+   "Consumer Discretionary": 11.1,
+   "Communication": 10.2,
+   "Industrials": 10.1,
+   "Consumer Staples": 4.0,
+   "Materials": 2.8,
+   "Energy": 2.8,
+   "Real Estate": 1.6,
+   "Health Care": 1.5,
+   "Other": 1.6
+  },
+  "benchmark": "MSCI AC Asia ex Japan",
+  "asof": "กลุ่มธุรกิจ 2026-07-31 / ประเทศ 2026-06-30 (ข้อมูลจากไฟล์ของเพื่อน ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://dng-api.invesco.com/cache/v1/accounts/en_CH/shareclasses/LU1775949628/factsheet?idType=isin&documentType=MR&productType=GPR"
+ },
+ "goldman sachs europe core equity portfolio": {
+  "country": {
+   "United Kingdom": 20.28,
+   "France": 17.78,
+   "Germany": 17.18,
+   "Switzerland": 15.18,
+   "Netherlands": 8.99,
+   "Spain": 4.9,
+   "Italy": 4.5,
+   "Sweden": 3.2,
+   "Europe (อื่น ๆ)": 4.7,
+   "Other": 3.3
+  },
+  "sector": {
+   "Financials": 24.75,
+   "Industrials": 19.08,
+   "Health Care": 12.46,
+   "Information Technology": 11.8,
+   "Consumer Staples": 8.23,
+   "Consumer Discretionary": 7.94,
+   "Materials": 5.13,
+   "Energy": 4.56,
+   "Utilities": 3.22,
+   "Communication": 2.2,
+   "Real Estate": 0.63
+  },
+  "benchmark": "MSCI Europe",
+  "asof": "กลุ่มธุรกิจ 2026-06-30 / ประเทศ 2026-04-30 (ข้อมูลจากไฟล์ของเพื่อน ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.fidelity.co.uk/factsheet-data/factsheet/LU0234682044-goldman-sachs-europe-core-equity/portfolio"
+ },
+ "baillie gifford worldwide emerging markets leading companies": {
+  "country": {
+   "South Korea": 21.69,
+   "China": 19.4,
+   "Taiwan": 19.1,
+   "United States": 11.58,
+   "Brazil": 8.39,
+   "India": 5.85,
+   "Other": 13.99
+  },
+  "sector": {
+   "Information Technology": 39.15,
+   "Financials": 16.01,
+   "Consumer Discretionary": 10.33,
+   "Communication": 9.08,
+   "Industrials": 6.44,
+   "Materials": 4.46,
+   "Energy": 3.55,
+   "Other": 10.98
+  },
+  "benchmark": "MSCI Emerging Markets",
+  "asof": "2026-07-31 (ข้อมูลจากไฟล์ของเพื่อน ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.fundslibrary.co.uk/FundsLibrary.BrandedTools/pershing/DataOnline/HtmlFactsheet/768c82cb-3bfa-46cb-9dcd-42ece2b4921d"
+ },
+ "amova ark disruptive innovation": {
+  "country": {
+   "United States": 87.4,
+   "Canada": 5.3,
+   "Switzerland": 2.1,
+   "Taiwan": 1.6,
+   "Sweden": 1.0,
+   "Other": 2.6
+  },
+  "sector": {
+   "Information Technology": 31.0,
+   "Health Care": 24.5,
+   "Financials": 14.3,
+   "Consumer Discretionary": 13.4,
+   "Communication": 11.4,
+   "Industrials": 4.1,
+   "Energy": 0.6,
+   "Other": 0.7
+  },
+  "benchmark": "MSCI World",
+  "asof": "2026-07-31 (ข้อมูลจากไฟล์ของเพื่อน ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://sg.amova-am.com/docs/default-source/sg-library/fund/factsheet/AMOVA-ARK-DISRUPTIVE-INNOVATION-FUND-FACTSHEET.pdf?sfvrsn=67db7b53_9"
+ },
+ "neuberger berman strategic income": {
+  "country": {
+   "United States": 75.3,
+   "Europe (ภูมิภาค)": 10.7,
+   "Emerging Markets (ภูมิภาค)": 9.7,
+   "United Kingdom": 3.0,
+   "Japan": 0.4,
+   "Other": 0.1,
+   "Cash": 0.5
+  },
+  "asof": "2026-07-31 (ตราสารหนี้; ข้อมูลจากไฟล์ของเพื่อน ยังไม่ได้ตรวจกับต้นฉบับ; ปรับสัดส่วนรวมเป็น 100)",
+  "source": "https://www.nb.com/handlers/documents.ashx?item_id=aee2f99a-13e1-4ad6-a116-462bb74f609f"
+ },
+ "lo asia diversified high yield bond x1 ia": {
+  "country": {
+   "China": 17.9,
+   "Hong Kong": 15.2,
+   "India": 12.7,
+   "Emerging Markets (ตุรกี)": 8.8,
+   "Indonesia": 6.5,
+   "Other": 38.9
+  },
+  "asof": "2026-07-31 (ตราสารหนี้; เปิดเผยแค่ 5 ประเทศแรก; ข้อมูลจากไฟล์ของเพื่อน ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.kasikornasset.com/FundDocument/Fund_Fact_Sheet/K-AHYC-UI_ENG.pdf"
+ },
+ "ab sustainable global thematic portfolio": {
+  "country": {
+   "United States": 63.19,
+   "United Kingdom": 5.82,
+   "Brazil": 5.6,
+   "Canada": 5.09,
+   "Japan": 2.77,
+   "Switzerland": 2.73,
+   "Taiwan": 2.61,
+   "China": 2.46,
+   "Hong Kong": 2.38,
+   "Other": 7.35
+  },
+  "sector": {
+   "Information Technology": 35.34,
+   "Industrials": 16.85,
+   "Financials": 16.24,
+   "Health Care": 12.87,
+   "Consumer Discretionary": 5.94,
+   "Utilities": 4.66,
+   "Consumer Staples": 3.78,
+   "Energy": 2.33,
+   "Other": 1.99
+  },
+  "benchmark": "MSCI ACWI",
+  "asof": "2025-06-30 (เก่า; ข้อมูลจากไฟล์ของเพื่อน ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.insurance.hsbc.com.sg/content/dam/hsbc/insn/documents/funds/ilpfund/ab/sustainable-global-thematic-portfolio/factsheet/ab-susglobalthematic-ffs-usdsgd.pdf"
+ },
+ "jpmorgan investment global dividend": {
+  "country": {
+   "United States": 58.32,
+   "Europe (ภูมิภาค)": 14.06,
+   "Emerging Markets (ภูมิภาค)": 10.4,
+   "United Kingdom": 7.03,
+   "Japan": 5.84,
+   "Canada": 0.99,
+   "Other": 2.38,
+   "Cash": 0.99
+  },
+  "sector": {
+   "Information Technology": 25.1,
+   "Financials": 17.8,
+   "Health Care": 9.9,
+   "Industrials": 8.2,
+   "Consumer Discretionary": 6.1,
+   "Utilities": 6.0,
+   "Communication": 5.3,
+   "Energy": 4.5,
+   "Other": 16.1,
+   "Cash": 1.0
+  },
+  "benchmark": "MSCI ACWI",
+  "asof": "2026-07-31 (ข้อมูลจากไฟล์ของเพื่อน ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/literature/fact-sheet/jpmif-global_dividend_e.pdf"
+ },
+ "ftgf clearbridge global infrastructure income": {
+  "country": {
+   "United States": 27.77,
+   "Canada": 18.81,
+   "France": 13.83,
+   "Italy": 7.92,
+   "Spain": 7.57,
+   "Germany": 4.74,
+   "Australia": 4.58,
+   "United Kingdom": 4.31,
+   "Other": 7.35,
+   "Cash": 3.12
+  },
+  "sector": {
+   "Utilities": 56.08,
+   "Industrials": 21.43,
+   "Energy": 17.93,
+   "Other": 1.42,
+   "Cash": 3.12
+  },
+  "benchmark": "FTSE Global Core Infrastructure 50/50",
+  "asof": "2026-07-31 (ข้อมูลจากไฟล์ของเพื่อน ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.franklintempletoncyprus.com/download/en-cy/factsheet/c631e4f4-3e9f-4b71-b1a0-bc1f97f5342b/Factsheet-FTGFClearBridgeGlobalInfrastructureIncomeFund-XUSDDIS(M)PLUS(e)-96333-X2M-FF-LU-en-GB.PDF"
+ },
+ "roundhill memory etf": {
+  "country": {
+   "South Korea": 47.65,
+   "United States": 33.37,
+   "China": 6.09,
+   "Taiwan": 5.19,
+   "Ireland": 4.6,
+   "Japan": 3.1
+  },
+  "sector": {
+   "Information Technology": 100.0
+  },
+  "asof": "2026-08-31 (คำนวณจากรายการหุ้น; ข้อมูลจากไฟล์ของเพื่อน ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://stockanalysis.com/etf/dram/holdings/"
+ },
+ "robeco indian equities": {
+  "country": {
+   "India": 100.0
+  },
+  "sector": {
+   "Financials": 32.17,
+   "Consumer Discretionary": 15.08,
+   "Materials": 13.69,
+   "Information Technology": 8.09,
+   "Industrials": 8.09,
+   "Consumer Staples": 7.09,
+   "Health Care": 5.79,
+   "Communication": 3.7,
+   "Energy": 3.6,
+   "Utilities": 2.7
+  },
+  "asof": "2026-07-31 (ข้อมูลจากไฟล์ของเพื่อน ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.robeco.com/files/doca/CGF_IND_U_D-fact-202607-profgloben.pdf"
+ },
+ "dws invest esg climate opportunities": {
+  "country": {
+   "United States": 42.1,
+   "Germany": 9.2,
+   "France": 8.7,
+   "Denmark": 8.4,
+   "Italy": 3.7,
+   "China": 3.2,
+   "Ireland": 3.2,
+   "United Kingdom": 2.9,
+   "Sweden": 2.5,
+   "Netherlands": 2.3,
+   "Japan": 2.3,
+   "Other": 11.5
+  },
+  "sector": {
+   "Industrials": 45.5,
+   "Information Technology": 20.2,
+   "Utilities": 8.7,
+   "Materials": 8.6,
+   "Health Care": 6.2,
+   "Financials": 4.0,
+   "Consumer Staples": 2.1,
+   "Consumer Discretionary": 1.9,
+   "Real Estate": 1.4,
+   "Other": 1.4
+  },
+  "asof": "2026-07-31 (ข้อมูลจากไฟล์ของเพื่อน ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://download.dws.com/download/asset/a18b0192-28aa-4b24-b985-b83e540b2dd8?tenant=ActiveEmea"
+ },
+ "pgim global select real estate securities": {
+  "country": {
+   "United States": 66.6,
+   "Japan": 7.9,
+   "Australia": 5.9,
+   "Hong Kong": 3.2,
+   "Singapore": 3.1,
+   "United Kingdom": 2.9,
+   "France": 2.5,
+   "Europe (Belgium)": 2.3,
+   "Canada": 1.9,
+   "Sweden": 1.3,
+   "Other": 2.4
+  },
+  "sector": {
+   "Real Estate": 99.8,
+   "Cash": 0.2
+  },
+  "benchmark": "FTSE EPRA Nareit Developed",
+  "asof": "2026-07-31 (ข้อมูลจากไฟล์ของเพื่อน ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.pgim.com/ch/en/intermediary/funds/ucits/pgim-global-select-real-estate-securities1/pgim-global-select-real-estate-securities-fund-usd-i"
+ },
+ "vaneck space innovators etf": {
+  "country": {
+   "United States": 67.57,
+   "Japan": 6.33,
+   "United Kingdom": 5.93,
+   "Canada": 5.71,
+   "Other": 14.46
+  },
+  "sector": {
+   "Communication": 46.28,
+   "Industrials": 36.98,
+   "Information Technology": 16.74
+  },
+  "asof": "2026-07-31 (ข้อมูลจากไฟล์ของเพื่อน ยังไม่ได้ตรวจกับต้นฉบับ); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.justetf.com/en/etf-profile.html?isin=IE000YU9K6K2",
+  "benchmark": "MarketVector Global Space Industry Screened Index"
+ },
+ "ubs infrastructure equity": {
+  "country": {
+   "United States": 54.05,
+   "Canada": 13.39,
+   "Spain": 7.49,
+   "United Kingdom": 5.89,
+   "France": 5.49,
+   "Germany": 3.7,
+   "Brazil": 2.5,
+   "Mexico": 2.0,
+   "Italy": 1.5,
+   "China": 1.3,
+   "Other": 2.7
+  },
+  "sector": {
+   "Utilities": 38.26,
+   "Industrials": 31.87,
+   "Energy": 14.79,
+   "Real Estate": 11.19,
+   "Other": 3.9
+  },
+  "asof": "2026-07-31 (ข้อมูลจากไฟล์ของเพื่อน ยังไม่ได้ตรวจกับต้นฉบับ); ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.krungsriasset.com/DataWeb/AYFWeb/th/pdf/MTF_KFINFRA-A.pdf",
+  "benchmark": "MSCI World Core Infrastructure Index (Net Return, USD)"
+ },
+ "one life settlement limited partnership": {
+  "country": {
+   "United States": 100.0
+  },
+  "asof": "ตามนโยบายกอง (ลงทุนกรมธรรม์ชีวิตสหรัฐฯ; ข้อมูลจากไฟล์ของเพื่อน ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://media.ttbbank.com/1/mf/article/feb23/fund-factsheet-ONE-LS4-UI.pdf"
+ },
+ "ishares edge msci world quality factor etf": {
+  "country": {
+   "United States": 69.25,
+   "United Kingdom": 4.93,
+   "Switzerland": 4.38,
+   "Netherlands": 3.22,
+   "Other": 18.22
+  },
+  "sector": {
+   "Information Technology": 30.05,
+   "Financials": 16.23,
+   "Industrials": 11.06,
+   "Health Care": 9.24,
+   "Consumer Discretionary": 8.99,
+   "Communication": 8.05,
+   "Consumer Staples": 4.79,
+   "Energy": 4.01,
+   "Materials": 3.34,
+   "Utilities": 2.46,
+   "Other": 1.78
+  },
+  "benchmark": "MSCI World Sector Neutral Quality",
+  "asof": "กลุ่มธุรกิจ 2026-09-02 / ประเทศ 2026-07-30 (ข้อมูลจากไฟล์ของเพื่อน ยังไม่ได้ตรวจกับต้นฉบับ)",
+  "source": "https://www.ishares.com/uk/individual/en/products/270054/ishares-msci-world-quality-factor-ucits-etf"
+ },
+ "wellington global quality growth": {
+  "benchmark": "MSCI All Country World Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "blackrock global unconstrained equity": {
+  "benchmark": "MSCI World Net TR Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "spdr bridgewater all weather etf": {
+  "benchmark": "MSCI ACWI IMI Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "wellington global innovation": {
+  "benchmark": "MSCI All Country World Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "gqg partners us equity": {
+  "benchmark": "S&P 500 Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "ishares core 60 40 balanced allocation etf": {
+  "benchmark": "S&P Target Risk Balanced Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "amundi income opportunities": {
+  "benchmark": "ICE BofA US 3-Month Treasury Bill Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "jpmorgan liquidity standard money market vnav": {
+  "benchmark": "ICE BofA US 3-Month Treasury Bill Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "bgf china bond": {
+  "benchmark": "1Y China Household Savings Deposits Rate Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "calamos autocallable income etf": {
+  "benchmark": "MerQube US Large Cap Vol Advantage Autocallable Total Return Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "goldman sachs japan equity partners portfolio": {
+  "benchmark": "TOPIX (Total Return Net)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "blackrock advantage us equity": {
+  "benchmark": "MSCI USA Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "xtrackers artificial intelligence big data etf": {
+  "benchmark": "Nasdaq Global Artificial Intelligence and Big Data Total Net Return Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "bgf fintech": {
+  "benchmark": "FTSE Global Fintech & Blockchain Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "schroder isf global target return": {
+  "benchmark": "ICE BofA 3 Month US Treasury Bill Index plus 5% per annum (before fees)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "ishares core euro stoxx 50 etf": {
+  "benchmark": "STOXX Eurozone 50 (Net Return)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "axa world us high yield bonds": {
+  "benchmark": "ICE BofA US High Yield Index (Total Return, USD)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "pictet premium brands": {
+  "benchmark": "MSCI AC World (EUR)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "pictet global thematic opportunities": {
+  "benchmark": "MSCI AC World Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "schroder isf global climate change equity": {
+  "benchmark": "MSCI All Country World (Net TR) Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "allianz global artificial intelligence": {
+  "benchmark": "50% MSCI ACWI Index / 50% MSCI World Information Technology Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "global property equities": {
+  "benchmark": "FTSE EPRA Nareit Developed Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "schroder isf global sustainable growth": {
+  "benchmark": "MSCI ACWI (Net TR) Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "ab american growth portfolio": {
+  "benchmark": "Russell 1000 Growth Index (Total Return, USD)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "ab low volatility equity portfolio": {
+  "benchmark": "MSCI World Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "fidelity global dividend plus y": {
+  "benchmark": "MSCI ACWI Index (Net)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "fidelity global dividend": {
+  "benchmark": "MSCI ACWI Index (Net)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "fssa indian subcontinent": {
+  "benchmark": "MSCI India Net Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "fssa greater china growth": {
+  "benchmark": "MSCI Golden Dragon Net Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "mufg japan equity small cap": {
+  "benchmark": "MSCI Japan Small Cap Index (gross dividends, JPY)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "t rowe price global technology equity": {
+  "benchmark": "MSCI AC World Information Technology 10/40 Net Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "jpmorgan us select equity plus": {
+  "benchmark": "S&P 500 Index (Total Return Net of 30% withholding tax)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "man global investment grade opportunities": {
+  "benchmark": "ICE BofA Global Large Cap Corporate Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "gmo quality investment": {
+  "benchmark": "MSCI World Index (net of withholding tax)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "defiance memory etf": {
+  "benchmark": "Indxx Defiance Global Memory Chip Select Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "t rowe price us blue chip equity": {
+  "benchmark": "S&P 500 Index Net 30% Withholding Tax",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "wellington strategic european equity": {
+  "benchmark": "MSCI Europe Index (Net)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "fidelity indonesia": {
+  "benchmark": "MSCI Indonesia IMI Capped 8% Index (Net)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "amundi polen capital global growth": {
+  "benchmark": "MSCI World All Countries (ACWI) (Net dividend) Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "schroder isf emerging asia": {
+  "benchmark": "MSCI Emerging Markets Asia (Net TR) Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "pimco gis global bond": {
+  "benchmark": "Bloomberg Global Aggregate Index (USD Hedged)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "ishares ethereum trust etf": {
+  "benchmark": "CME CF Ether-Dollar Reference Rate – New York Variant",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "chinaamc csi 500 index enhanced": {
+  "benchmark": "CSI 500 Index return x 95% + after-tax RMB demand deposit rate x 5%",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "jupiter india select": {
+  "benchmark": "MSCI India Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "kbi global sustainable infrastructure": {
+  "benchmark": "S&P Global Infrastructure Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "hsbc islamic global equity index": {
+  "benchmark": "S&P Global 1200 Shariah Select Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "arcus japan": {
+  "benchmark": "TOPIX Total Return (TOPIX TR) Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "bgf continental european flexible": {
+  "benchmark": "FTSE World Europe ex UK Net TR Index (EUR)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "man ahl targetrisk": {
+  "benchmark": "60%/40% Composite Index (60% MSCI World Net Total Return Hedged, 40% Bloomberg Global Aggregate Bond Index Hedged)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "european smaller companies": {
+  "benchmark": "FTSE Developed Europe Small Cap Index (EUR)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "bnp paribas health care innovators": {
+  "benchmark": "MSCI World Health Care 10/40 (NR)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "invesco coinshares global blockchain etf": {
+  "benchmark": "CoinShares Blockchain Global Equity Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "dws invest asian bonds": {
+  "benchmark": "JP Morgan JACI Asia Pacific Credit Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "bgf world real estate securities": {
+  "benchmark": "FTSE EPRA Nareit Developed Index (Net)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "vaneck indonesia index etf": {
+  "benchmark": "MVIS Indonesia Index (MVIDXTR)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "pimco commodity real return": {
+  "benchmark": "Bloomberg Commodity Index Total Return",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "spdr bloomberg 1 3 month t bill etf": {
+  "benchmark": "Bloomberg 1-3 Month U.S. Treasury Bill Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "polar capital biotechnology": {
+  "benchmark": "NASDAQ Biotechnology Net Total Return Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "global china clean energy etf": {
+  "benchmark": "Solactive China Clean Energy Index NTR",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "invesco emerging markets ex china equity": {
+  "benchmark": "MSCI Emerging Markets ex China 10/40 Index (USD)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "global cloud computing etf": {
+  "benchmark": "Indxx Global Cloud Computing Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "ishares u treasury bond etf": {
+  "benchmark": "ICE U.S. Treasury Core Bond Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "global real estate securities": {
+  "benchmark": "FTSE EPRA/NAREIT Developed Index (Net Total Return, USD)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "lo world brands": {
+  "benchmark": "MSCI World Index (Total Return, Net Dividends)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "bny mellon global credit": {
+  "benchmark": "Bloomberg Global Aggregate Credit Total Return Index Hedged USD",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "pictet robotics": {
+  "benchmark": "MSCI AC World Index (USD)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "henderson horizon japanese smaller companies": {
+  "benchmark": "Russell/Nomura Small Cap Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "invesco global founders owners": {
+  "benchmark": "MSCI AC World (Net Total Return)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "jpmorgan investment global macro opportunities": {
+  "benchmark": "ICE BofA ESTR Overnight Rate Index (Total Return) in EUR",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "jpmorgan asean equity": {
+  "benchmark": "MSCI AC ASEAN 10/40 Index (Total Return Net)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "vanguard morningstar small cap etf": {
+  "benchmark": "Morningstar US Small Cap Index (formerly CRSP US Small Cap Index)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "pimco gis capital securities": {
+  "benchmark": "ICE BofA SOFR Overnight Rate Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "fidelity absolute return global equity": {
+  "benchmark": "SOFR Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "ishares agribusiness etf": {
+  "benchmark": "S&P Commodity Producers Agribusiness Index NTR",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "bgf world energy": {
+  "benchmark": "MSCI World Energy 30% Buffer 10/40 Net Index (USD)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "vontobel mtx sustainable emerging markets leaders": {
+  "benchmark": "MSCI Emerging Markets Index (Total Return Net)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "allianz global metals and mining": {
+  "benchmark": "MSCI ACWI Metals & Mining 30% Buffer 10/40 Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "jpmorgan europe dynamic technologies": {
+  "benchmark": "MSCI Europe Investable Market Information Technology 10/40 Index (Total Return Net)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "fidelity pacific": {
+  "benchmark": "MSCI AC Pacific Index (Net)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "fidelity global financial services": {
+  "benchmark": "MSCI ACWI Financials Index (Net)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "dcvfmvn diamond etf": {
+  "benchmark": "VN Diamond Index (VNDIAMOND)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "ishares innovation and tech active etf": {
+  "benchmark": "S&P 500 Index and Morningstar Global Artificial Intelligence Select Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "schroder isf global alternative energy": {
+  "benchmark": "MSCI Global Alternative Energy Index (Net TR)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "w e csi 300 china tracker": {
+  "benchmark": "CSI 300 Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "invesco continental european small cap equity": {
+  "benchmark": "MSCI Europe ex UK Small Cap Index (Net Total Return)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "jpm income": {
+  "benchmark": "Bloomberg US Aggregate Index (Total Return Gross)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "bnp paribas sustainable multi asset growth": {
+  "benchmark": "75% MSCI AC World (EUR) NR + 25% Bloomberg Barclays Euro Aggregate (EUR) RI",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "global robotics artificial intelligence etf": {
+  "benchmark": "Indxx Global Robotics & Artificial Intelligence Thematic Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "global video games esports etf": {
+  "benchmark": "Solactive Video Games & Esports Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "t rowe price us large cap growth equity": {
+  "benchmark": "Russell 1000 Growth Index (Net 30%)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "franklin technology": {
+  "benchmark": "MSCI World Information Technology Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "templeton latin america": {
+  "benchmark": "MSCI EM Latin America Index-NR",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "baillie gifford pacific": {
+  "benchmark": "MSCI AC Asia ex Japan Index (in sterling)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "janus henderson global real estate equity income": {
+  "benchmark": "FTSE EPRA Nareit Global REIT Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "bgf asian high yield bond": {
+  "benchmark": "iBoxx ChinaBond Asian High Yield USD Hedged Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "schroder isf us small mid cap equity": {
+  "benchmark": "Russell 2500 Lagged (Net TR) Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "goldman sachs global small cap core equity portfolio": {
+  "benchmark": "S&P Developed SmallCap (Total Return Net)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "jpmorgan etfs us equity premium income active etf": {
+  "benchmark": "S&P 500 Index (Total Return Net)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "ubs digital health equity": {
+  "benchmark": "MSCI AC World (NR)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "morgan stanley investment us growth": {
+  "benchmark": "Russell 1000 Growth Net 30% Withholding Tax TR Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "morgan stanley investment us core equity": {
+  "benchmark": "S&P 500 Total Return Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "morgan stanley investment emerging leaders equity": {
+  "benchmark": "MSCI Emerging Markets Net Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "next tokyo stock exchange reit index exchange traded": {
+  "benchmark": "Tokyo Stock Exchange REIT Total Return Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "chinaamc csi a500 exchange traded": {
+  "benchmark": "CSI A500 Index",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ },
+ "wellington enduring infrastructure assets accumulating unhedged": {
+  "benchmark": "FTSE Global Core Infrastructure 50/50 Index (Net)",
+  "asof": "มีเฉพาะ benchmark ไม่มีข้อมูลประเทศ/กลุ่มธุรกิจ; ที่มา benchmark: ไฟล์ของเพื่อน (ยังไม่ได้ตรวจกับต้นฉบับ)"
+ }
+}
