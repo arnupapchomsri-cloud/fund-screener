@@ -241,7 +241,7 @@ async function profile(name, items) {
     for (const t of r.theme) add(col.theme, t, 100 * w);
     add(col.hedge, r.hedge || "ไม่ระบุ", 100 * w);
     for (const k of ["alpha", "tracking_error"]) {
-      const v = parseFloat(d?.stats?.[k]);
+      const v = parseFloat(d?.classes?.[r.cls]?.stats?.[k]);
       if (Number.isFinite(v)) { const o = col.sec[k] || (col.sec[k] = {s: 0, w: 0}); o.s += v * w; o.w += w; }
     }
     const pf = d?.portfolio?.rows;
